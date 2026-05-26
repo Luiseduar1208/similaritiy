@@ -1,0 +1,24 @@
+#ifndef _PERSONA
+#define _PERSONA
+#include <string>
+#define CANT 30 /**< Cantidad */
+using namespace std;
+
+class Persona{
+    private:
+    string nombre; /**< nombre */
+    int* respuestas; /**< respuestas */
+    void clonar(const Persona&); /**< Metodo auxiliar para clonar */
+
+    public:
+    Persona(); /**< Constructor por omision */
+    Persona(string, int[]); /**< Constructor que recibe el nombre y el vector */
+    Persona(const Persona&); /**< Constructor por copia */
+    ~Persona(); /**< Destruye las respuetas */
+    Persona& operator=(const Persona&); /**<sorbecarga de asignacion */
+    string getNombre(); /**< Getter */
+    int* getRespuestas(); /**< Getter */
+    int getAt(int);
+};
+
+#endif
