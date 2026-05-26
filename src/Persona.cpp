@@ -4,7 +4,7 @@ using namespace std;
 
 Persona::Persona(){
     nombre = "";
-    respuestas = 0;
+    this->respuestas = new int[CANT];
 }
 
 void Persona::clonar(const Persona& otra){
@@ -37,14 +37,27 @@ Persona& Persona::operator=(const Persona& otra){
         delete[] respuestas;
     }
     clonar(otra);
+    return *this;
 }
 
 string Persona::getNombre(){
     return nombre;
 }
 
+void Persona::setNombre(string nombre) {
+    this->nombre = nombre;
+}
+
 int* Persona::getRespuestas(){
     return respuestas;
+}
+
+void Persona::setRespuestas(int* newAns) {
+    delete[] respuestas;
+    respuestas = new int[CANT];
+    for (int i = 0; i < CANT; i++) {
+        respuestas[i] = newAns[i];
+    }
 }
 
 int Persona::getAt(int i) {

@@ -15,9 +15,15 @@ class Persona{
     Persona(string, int[]); /**< Constructor que recibe el nombre y el vector */
     Persona(const Persona&); /**< Constructor por copia */
     ~Persona(); /**< Destruye las respuetas */
-    Persona& operator=(const Persona&); /**<sorbecarga de asignacion */
+
+    Persona& operator=(const Persona&); /**<sobrecarga de asignacion */
+
     string getNombre(); /**< Getter */
+    void setNombre(string);
+
     int* getRespuestas(); /**< Getter */
+    void setRespuestas(int*);
+
     int getAt(int);
 };
 
