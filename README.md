@@ -1,6 +1,6 @@
 # TAREA PROGRAMADA #1 CI-0113
 
-## Por: Luis Eduardo Hernández, Alejandro González y Daniel Mora
+## Por: Luis Eduardo Hernández, Alejandro González
 
 ## Universidad de Costa Rica
 
