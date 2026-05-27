@@ -19,7 +19,7 @@ class Lector {
 
     void close();
 
-    int leerPersona(Persona& p);
+    Persona leerPersona();
     
 };
 

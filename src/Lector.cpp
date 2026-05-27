@@ -16,7 +16,8 @@ int Lector::isOpen() {
   return archivo.is_open();
 }
 
-int Lector::leerPersona(Persona& p) {
+Persona Lector::leerPersona() {
+  Persona p;
   int algoQueLeer = 0;
   string linea;
   if (getline(archivo, linea)) {
@@ -39,7 +40,7 @@ int Lector::leerPersona(Persona& p) {
 
     algoQueLeer = 1;
   }
-  return algoQueLeer;
+  return p;
 }
 
 void Lector::close() {

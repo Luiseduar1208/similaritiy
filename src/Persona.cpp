@@ -4,6 +4,7 @@ using namespace std;
 
 Persona::Persona(){
     nombre = "";
+    id = 0;
     this->respuestas = new int[CANT];
 }
 
@@ -62,5 +63,13 @@ void Persona::setRespuestas(int* newAns) {
 
 int Persona::getAt(int i) {
     return respuestas[i];
+}
+
+int Persona::getId() {
+    return id;
+}
+
+void Persona::setId(int i) {
+    this->id = i;
 }
 

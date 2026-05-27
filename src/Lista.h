@@ -25,10 +25,12 @@ class Lista {
 
     Celda * primera;
 	  Celda * ultima;
+		int size;
 
     void _init(){
 	    this->primera = 0;
 	    this->ultima = 0;	
+			this->size = 0;
     }
 	  
 	  void _liberarMemoria(){
@@ -96,6 +98,7 @@ class Lista {
 		    actualThis = actualThis->siguiente;
 		    actualOtra = actualOtra->siguiente;
 	    }
+			this->size = otra.size;
     }
   }
 	Lista& operator=(const Lista & otra){
@@ -108,6 +111,7 @@ class Lista {
 	  this->ultima = victima.ultima;
 	  victima.primera = 0;
 	  victima.ultima = 0;
+		this->size = otra.size;
 	  return *this;
   }
 	 
@@ -122,8 +126,46 @@ class Lista {
 		  nueva->anterior = ultima;
 		  ultima = nueva; // ultima = ultima->siguiente;
 	  }
+		size++;
 		return *this;
   }
+
+	void pop() {
+		if (primera) {
+			Celda* victim = primera;
+
+			primera = primera->siguiente;
+			if (primera) {
+				primera->anterior = nullptr;
+			} else {
+				ultima = nullptr;
+			} 
+
+			victim->siguiente = nullptr;
+			delete victim;
+			size--;
+		}
+	}
+
+	int isEmpty() {
+		return (size == 0);
+	}
+
+	int getSize() {
+		return size;
+	}
+
+	T getAt(int idx) {
+		Celda* actual = primera;
+		int i = 0; 
+
+		while (actual != nullptr && i < idx) {
+			actual = actual->siguiente;
+			i++;
+		}
+		return actual->elemento;
+	}
+
 
   Iterador begin(){
     Iterador actual( primera );

@@ -8,6 +8,8 @@ class Persona{
     private:
     string nombre; /**< nombre */
     int* respuestas; /**< respuestas */
+    int id;
+
     void clonar(const Persona&); /**< Metodo auxiliar para clonar */
 
     public:
@@ -23,6 +25,9 @@ class Persona{
 
     int* getRespuestas(); /**< Getter */
     void setRespuestas(int*);
+
+    int getId();
+    void setId(int);
 
     int getAt(int);
 };
