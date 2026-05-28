@@ -49,10 +49,12 @@ Persona Lector::leerPersonaAux(int i) {
 Lista<Persona> Lector::cargarListaPersonas() {
   Lista<Persona> l;
   int i = 0;
+  Persona p = leerPersonaAux(i);
 
-  while (!eof()) {
-    l.push_back(leerPersonaAux(i));
+  while (p.getNombre() != "") {
+    l.push_back(p);
     i++;
+    p = leerPersonaAux(i);
   }
   return l;
 }

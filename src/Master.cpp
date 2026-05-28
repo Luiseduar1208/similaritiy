@@ -9,14 +9,18 @@
 void Master::inicializar() {
   Lista<int> indicesUsados;
   srand(time(0));
+
   for (int i = 0; i < k; i++) {
 
     int aleatorio = rand() % personas.getSize(); 
+
     Persona centroide = personas.getAt(aleatorio);
+
     double* centroideCast = new double[CANT];
     for (int j = 0; j < CANT; j++) {
       centroideCast[j] = (double) centroide.getAt(j);
     }
+
     
     int usado = 0;
 
@@ -27,13 +31,16 @@ void Master::inicializar() {
     }
     if (usado == 1) {
       i--;
+      delete[] centroideCast;
     } else {
 
       indicesUsados.push_back(centroide.getId());
 
       Grupo g;
       g.setCentroide(centroideCast);
+
       grupos.push_back(g);
+
       
       delete[] centroideCast;
     }
@@ -98,9 +105,11 @@ Master::~Master() {
 
 void Master::ejecutar() {
   inicializar();
+
   int cambios = 0; 
   int veces = 0;
   while (cambios != 0 || veces == 0) {
+
     cambios = asignar();
     recalcular();
     veces++;
@@ -116,7 +125,7 @@ Persona& Master::buscarMasSimilar(string nombre) {
   }
 
   int idxGrupo = asignaciones[id];
-
+  grupos.getAt(idxGrupo).calcularDistancias(personas, metrica);
   return grupos.getAt(idxGrupo).buscarMasSimilar(id, personas);
   
 }

@@ -11,6 +11,7 @@ Persona::Persona(){
 void Persona::clonar(const Persona& otra){
     this->nombre = otra.nombre;
     this->respuestas = new int[CANT];
+    this->id = otra.id;
     for(int i = 0; i < CANT; ++i){
         this->respuestas[i] = otra.respuestas[i];
     }
