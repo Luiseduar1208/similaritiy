@@ -11,7 +11,7 @@ class Lista {
    }
    private:   
     class Celda {
-	    friend class Iterador;
+	
       public:
         T elemento;
         Celda * anterior;
@@ -44,39 +44,6 @@ class Lista {
     }	  
 
    public:
-      class Iterador {
-		  friend class Lista;
-	  private:
-		  Celda * actual;
-		  Iterador( Celda * actual){
-	    this->actual = actual;
-    }
-
-	public:
-		Iterador(){
-	    this->actual = 0;
-    }	
-			
-    int operator==( Iterador& otro){
-	    return this->actual == otro.actual;
-    }			
-    int operator!=( Iterador& otro){
-	    return !(this->actual == otro.actual);
-    }						
-		T & operator*(){
-	    return this->actual->elemento;
-    }
-		Iterador & operator++(){
-	    this->actual = this->actual->siguiente;
-	    return *this;
-    }
-    Iterador operator++(int noSeUsa){
-      Iterador viejo( this->actual );
-      this->actual = this->actual->siguiente;
-      return viejo;
-      }   
-	};
-   
 
   Lista(){
 	  _init();
@@ -124,7 +91,7 @@ class Lista {
 	  else {
 		  ultima->siguiente = nueva;
 		  nueva->anterior = ultima;
-		  ultima = nueva; // ultima = ultima->siguiente;
+		  ultima = nueva;
 	  }
 		size++;
 		return *this;
@@ -167,25 +134,5 @@ class Lista {
 	}
 
 
-  Iterador begin(){
-    Iterador actual( primera );
-    return actual;
-	
-  }
-
-  Iterador end(){
-    Iterador actual;
-    return actual;
-  }
-
-	ostream& imprimir(ostream& salida){
-		Celda * actual = primera;
-		while(actual){
-			salida << actual->elemento<<" ";
-			actual=actual->siguiente;
-		}
-		salida << endl;
-		return salida;
-	}
 };
 #endif
