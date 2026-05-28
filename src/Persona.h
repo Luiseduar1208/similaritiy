@@ -15,6 +15,7 @@ class Persona{
     public:
     Persona(); /**< Constructor por omision */
     Persona(string, int[]); /**< Constructor que recibe el nombre y el vector */
+    Persona(double* respuestas); /**< A base de un centroide crea una persona nueva */
     Persona(const Persona&); /**< Constructor por copia */
     ~Persona(); /**< Destruye las respuetas */
 

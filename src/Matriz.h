@@ -27,7 +27,7 @@ class Matriz {
 
     }
 
-    void clone(Matriz& other) {
+    void clone(const Matriz& other) {
       this->_init(other.filas, other.columnas);
 
       this->filas = other.filas;
@@ -62,7 +62,7 @@ class Matriz {
       _liberate();
     }
 
-    Matriz& operator=(Matriz& other) {
+    Matriz& operator=(const Matriz& other) {
       if(m) {
         this->_liberate();
       }

@@ -155,7 +155,7 @@ class Lista {
 		return size;
 	}
 
-	T getAt(int idx) {
+	T& getAt(int idx) {
 		Celda* actual = primera;
 		int i = 0; 
 

@@ -24,6 +24,14 @@ Persona::Persona(string nombre, int respuestas[]){
     }
 }
 
+Persona::Persona(double* respuestas) {
+    nombre = "centroide";
+    this->respuestas = new int[CANT];
+    for (int i = 0; i < CANT; i++) {
+        this->respuestas[i] = (int) (respuestas[i]);
+    }
+}
+
 Persona::Persona(const Persona& otra){
     clonar(otra);
 }

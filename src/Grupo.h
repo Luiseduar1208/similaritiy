@@ -3,11 +3,15 @@
 
 #include "Lista.h"
 #include "Persona.h"
+#include "Matriz.h"
+
+#define CANT 30
 
 class Grupo {
   private:
     Lista<int> miembros;
     double* centroide;
+    Matriz<double> distancias;
 
     void clone(const Grupo&);
     void init();
@@ -23,9 +27,15 @@ class Grupo {
     void limpiarMiembros();
 
     Lista<int>& getMiembros();
+    int getCantMiembros();
+
     double* getCentroide();
     void setCentroide(double*);
-    void recalcularCentroide(Lista<Persona>& personas);
+    void recalcularCentroide(Lista<Persona>& );
+
+    double calcularUnaDistancia(Persona&, Persona&, int);
+    void calcularDistancias(Lista<Persona>&, int);
+    Persona& buscarMasSimilar(int, Lista<Persona>&);
 };
 
 #endif

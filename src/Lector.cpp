@@ -16,9 +16,12 @@ int Lector::isOpen() {
   return archivo.is_open();
 }
 
-Persona Lector::leerPersona() {
+int Lector::eof(){
+	return archivo.eof();
+}
+
+Persona Lector::leerPersonaAux(int i) {
   Persona p;
-  int algoQueLeer = 0;
   string linea;
   if (getline(archivo, linea)) {
     stringstream ss(linea);
@@ -38,9 +41,20 @@ Persona Lector::leerPersona() {
 
     delete[] respuestas;
 
-    algoQueLeer = 1;
+    p.setId(i);
   }
   return p;
+}
+
+Lista<Persona> Lector::cargarListaPersonas() {
+  Lista<Persona> l;
+  int i = 0;
+
+  while (!eof()) {
+    l.push_back(leerPersonaAux(i));
+    i++;
+  }
+  return l;
 }
 
 void Lector::close() {

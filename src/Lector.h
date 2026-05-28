@@ -2,6 +2,7 @@
 #define _LECTOR
 
 #include "Persona.h"
+#include "Lista.h"
 #include <iostream>
 #include <sstream>
 #include <fstream>
@@ -11,15 +12,18 @@ using namespace std;
 class Lector {
   private:
     fstream archivo;
+    Persona leerPersonaAux(int i);
   public:
     Lector();
     Lector(string);
+
+    int eof();
 
     int isOpen();
 
     void close();
 
-    Persona leerPersona();
+    Lista<Persona> cargarListaPersonas();
     
 };
 
