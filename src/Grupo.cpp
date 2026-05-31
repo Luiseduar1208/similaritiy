@@ -100,17 +100,23 @@ double Grupo::calcularUnaDistancia(Persona& p1, Persona& p2, int metrica) {
   if (metrica == 1) {
     Hamming<double> h;
     d = h.calcularDistancia(p1, p2);
-  } else if (metrica == 2) {
-    Manhattan<double> m;
-    d = m.calcularDistancia(p1, p2);
-  } else if (metrica == 3) {
-    Coseno<double> c;
-    d = c.calcularDistancia(p1,p2);
-  } else if (metrica == 4) {
-    Euclidiana<double> e;
-    d = e.calcularDistancia(p1,p2);
+  } else {
+    if (metrica == 2) {
+      Manhattan<double> m;
+      d = m.calcularDistancia(p1, p2);
+  } else {
+    if (metrica == 3) {
+      Coseno<double> c;
+      d = c.calcularDistancia(p1,p2);
+  } else {
+    if (metrica == 4) {
+      Euclidiana<double> e;
+      d = e.calcularDistancia(p1,p2);
   }
+    }
+      }
   return d;
+  }
 }
 
 void Grupo::calcularDistancias(Lista<Persona>& personas, int metrica) {
