@@ -6,10 +6,21 @@
 #include <string>
 using namespace std;
 
-Lector::Lector(string name) {
-  archivo.open(name);
+Lector::Lector(string nombre) {
+  archivo.open(nombre);
   string header;
-  getline(archivo, header); //SE SALTA EL ENCABEZADO
+  getline(archivo, header); 
+}
+
+void Lector::cambiarArchivo(string nombre) {
+  if(archivo.is_open()){
+    close();
+  }
+  archivo.open(nombre);
+  if(archivo.is_open()){
+    string header;
+    getline(archivo, header);
+  }
 }
 
 int Lector::isOpen() {

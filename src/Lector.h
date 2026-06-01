@@ -14,8 +14,10 @@ class Lector {
     fstream archivo;
     Persona leerPersonaAux(int i);
   public:
-    Lector();
+    
     Lector(string);
+
+    void cambiarArchivo(string);
 
     int eof();
 
