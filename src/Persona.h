@@ -4,32 +4,70 @@
 #define CANT 30 /**< Cantidad */
 using namespace std;
 
+/**
+ * @class Persona
+ * @brief Perfil que tiene las respuestas de la persona, su nombre y id en la lista
+ */
+
 class Persona{
     private:
-    string nombre; /**< nombre */
-    int* respuestas; /**< respuestas */
-    int id;
+    string nombre; /**< Nombre de la persona */
+    int* respuestas; /**< Respuestas que dio la persona*/
+    int id; /**< Id de la persona en la lista, va por orden de aparicion */
 
-    void clonar(const Persona&); /**< Metodo auxiliar para clonar */
+    /**
+     * @brief Metodo auxiliar para clonar personas
+     * @param Persona por referencia
+     */
+    void clonar(const Persona&); 
 
     public:
-    Persona(); /**< Constructor por omision */
-    Persona(string, int[]); /**< Constructor que recibe el nombre y el vector */
-    Persona(double* respuestas); /**< A base de un centroide crea una persona nueva */
-    Persona(const Persona&); /**< Constructor por copia */
-    ~Persona(); /**< Destruye las respuetas */
 
-    Persona& operator=(const Persona&); /**<sobrecarga de asignacion */
+    /**
+     * @brief Constructor por omision
+     */
+    Persona(); 
 
-    string getNombre(); /**< Getter */
-    void setNombre(string);
+    /**
+     * @brief Constructor que recibe un nombre y vector para inicializar
+     * @param String nombre
+     * @param int[] vector con las respuestas
+     */
+    Persona(string, int[]);
 
-    void setRespuestas(int*);
+    /**
+     * @brief A base de un centroide crea una persona nueava
+     * @param Puntero de double que tiene un vector
+     */
+    Persona(double* respuestas);
 
-    int getId();
-    void setId(int);
+    /**
+     * @brief Constructor por copia
+     * @param Persona por referencia
+     */
+    Persona(const Persona&); 
 
-    int getAt(int);
+    /**
+     * @brief Destruye las respuestas
+     */
+    ~Persona();
+
+    /**
+     * @brief Sobrecarga del operador de asignacion
+     * @param Persona por referencia
+     */
+    Persona& operator=(const Persona&); 
+
+
+    string getNombre(); /**< Getter del nombre*/
+    void setNombre(string); /**< Setter del nombre */
+
+    void setRespuestas(int*); /**< Setter de las respuestas */
+
+    int getId(); /**< Getter del Id */
+    void setId(int); /**< Setter del Id */
+
+    int getAt(int); /**< Getter de una respuesta en especifico */
 };
 
 #endif
