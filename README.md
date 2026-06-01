@@ -9,7 +9,7 @@
 ### Créditos: Dr. Edgar Casasola
 Del cual se tomó el ejemplo de la lista en forma de plantilla ya preparada.
 
-### Resumen del programa: El programa se encarga de crear grupos con un centroide cada uno, los grupos están conformados por personas con respuestas parecidas entre sí. Primero, el programa calcula aleatoriamente los centroides y después los reasigna. Ahora los perfiles entran al grupo en el que se encuentra el centroide al que se parezca más. Cuando el usuario digite el nombre de la persona, el programa buscará el perfil más acorde a la persona que pidió el usuario, también enseñará a los siguientes más parecidos de mayor a menor.
+### Resumen del programa: El programa se encarga de crear grupos con un centroide cada uno, los grupos están conformados por personas con respuestas parecidas entre sí. Primero, el programa calcula aleatoriamente los centroides, los perfiles entran al grupo con el centroide más parecido. Después, el centroide se recalcula con el grupo ya completo. Cuando el usuario digite el nombre de la persona, el programa buscará el perfil más acorde a la persona que pidió el usuario, también enseñará a los siguientes más parecidos de mayor a menor.
 
 ## Ejecución: 
 En orden para ejecutar el programa, se deben seguir los siguientes pasos:
