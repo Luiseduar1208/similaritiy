@@ -1,4 +1,4 @@
-#ifndef GRUPOS_PROYECTO
+#ifndef GRUPOS_PROYECTO 
 #define GRUPOS_PROYECTO
 
 #include "Lista.h"
