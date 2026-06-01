@@ -58,10 +58,6 @@ void Persona::setNombre(string nombre) {
     this->nombre = nombre;
 }
 
-int* Persona::getRespuestas(){
-    return respuestas;
-}
-
 void Persona::setRespuestas(int* newAns) {
     delete[] respuestas;
     respuestas = new int[CANT];

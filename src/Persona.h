@@ -24,7 +24,6 @@ class Persona{
     string getNombre(); /**< Getter */
     void setNombre(string);
 
-    int* getRespuestas(); /**< Getter */
     void setRespuestas(int*);
 
     int getId();
