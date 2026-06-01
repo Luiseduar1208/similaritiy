@@ -23,10 +23,6 @@ template <class T> class Hamming {
         }
         return dato;
     }
-    
-    T getDistancia(){ // getter
-        return distancia;
-    }
 
 };
 

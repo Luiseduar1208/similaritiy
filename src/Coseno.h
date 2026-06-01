@@ -21,10 +21,6 @@ template <class T> class Coseno {
         dato = sumatoria(persona1, persona2);
         return dato;
     }
-    
-    T getDistancia(){ // getter
-        return distancia;
-    }
 
     T sumatoria(Persona& persona1, Persona& persona2) {
         T numerador = 0;

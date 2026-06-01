@@ -26,10 +26,6 @@ template <class T> class Euclidiana {
         return total;
     }
     
-    T getDistancia(){ // getter
-        return distancia;
-    }
-
 };
 
 #endif

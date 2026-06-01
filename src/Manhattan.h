@@ -30,10 +30,6 @@ template <class T> class Manhattan {
         }
         return dato;
     }
-    
-    T getDistancia(){ // getter
-        return distancia;
-    }
 
 };
 
