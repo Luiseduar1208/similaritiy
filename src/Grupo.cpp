@@ -115,7 +115,7 @@ double Grupo::calcularUnaDistancia(Persona& p1, Persona& p2, int metrica) {
   }
     }
       }
-  return d;
+    return d;
   }
 }
 
