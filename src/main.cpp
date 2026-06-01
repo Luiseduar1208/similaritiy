@@ -53,11 +53,9 @@ int main() {
 
   m.ejecutar();
 
-
-
   Persona& similar = m.buscarMasSimilar(nombre);
 
-
+  cout << "La persona mas similar es:" << endl; 
   cout << similar.getNombre() << endl;
 
   return 0;
