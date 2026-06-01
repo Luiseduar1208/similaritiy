@@ -5,8 +5,6 @@
 #include "Persona.h"
 #include "Matriz.h"
 
-#define CANT 30
-
 class Grupo {
   private:
     Lista<int> miembros;

@@ -1,10 +1,11 @@
 #include "Lista.h"
 #include "Persona.h"
+#include "Matriz.h"
 #include "Grupo.h"
 #include "Euclidiana.h"
 #include "Manhattan.h"
 #include "Coseno.h"
-#include "Hamming.h"
+#include "Hamming.h" 
 
 void Grupo::init() {
   centroide = new double[CANT];
@@ -16,7 +17,6 @@ void Grupo::init() {
 
 void Grupo::lib() {
   delete[] centroide;
-  
 }
 
 void Grupo::clone(const Grupo& other) {
@@ -26,7 +26,6 @@ void Grupo::clone(const Grupo& other) {
   
   }
   this->miembros = other.miembros;
-
 }
 
 Grupo::Grupo() {
@@ -35,37 +34,30 @@ Grupo::Grupo() {
 
 Grupo::~Grupo() {
   lib();
-
-
 }
 
 Grupo::Grupo(const Grupo& other) {
   clone(other);
-
 }
 
 Grupo& Grupo::operator=(const Grupo& other) {
   this->lib();
   clone(other);
   return *this;
-
 }
 
 void Grupo::addMiembro(int idx) {
   miembros.push_back(idx);
-
 }
 
 void Grupo::limpiarMiembros() {
   while (!miembros.isEmpty()) {
     miembros.pop();
   }
-
 }
 
 Lista<int>& Grupo::getMiembros() {
   return miembros;
-
 }
 
 int Grupo::getCantMiembros() {
@@ -74,13 +66,11 @@ int Grupo::getCantMiembros() {
 
 double* Grupo::getCentroide() {
   return centroide;
-
 }
 
 void Grupo::setCentroide(double* c) {
   for (int i = 0; i < CANT; i++) {
       centroide[i] = c[i];
-    
     }
 }
 
@@ -115,8 +105,8 @@ double Grupo::calcularUnaDistancia(Persona& p1, Persona& p2, int metrica) {
   }
     }
       }
-    return d;
   }
+  return d;
 }
 
 void Grupo::calcularDistancias(Lista<Persona>& personas, int metrica) {
@@ -130,7 +120,6 @@ void Grupo::calcularDistancias(Lista<Persona>& personas, int metrica) {
       int indice2 = miembros.getAt(j);
       Persona& p2 = personas.getAt(indice2);
       double d = calcularUnaDistancia(p1, p2, metrica);
-
       distancias.set(p1.getId(),p2.getId(), d);
     }
   }
