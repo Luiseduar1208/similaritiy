@@ -5,11 +5,6 @@
 #include "Persona.h"
 #include "Grupo.h"
 
-#define EUCLIDIANA 4
-#define COSENO 3
-#define MANHATTAN 2
-#define HAMMING 1
-
 class Master {
   private:
     Lista<Grupo> grupos;
