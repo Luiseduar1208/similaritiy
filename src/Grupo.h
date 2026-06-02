@@ -10,10 +10,12 @@ class Grupo {
     Lista<int> miembros;
     double* centroide;
     Matriz<double> distancias;
+    Lista<Persona> similares;
 
     void clone(const Grupo&);
     void init();
     void lib();
+
 
   public:
     Grupo();
@@ -33,7 +35,7 @@ class Grupo {
 
     double calcularUnaDistancia(Persona&, Persona&, int);
     void calcularDistancias(Lista<Persona>&, int);
-    Persona& buscarMasSimilar(int, Lista<Persona>&);
+    Lista<Persona>& buscarMasSimilar(int, Lista<Persona>&, int);
 };
 
 #endif

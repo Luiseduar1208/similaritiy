@@ -6,6 +6,8 @@
 #include "Manhattan.h"
 #include "Coseno.h"
 #include "Hamming.h" 
+#include <iostream>
+using namespace std;
 
 void Grupo::init() {
   centroide = new double[CANT];
@@ -125,24 +127,36 @@ void Grupo::calcularDistancias(Lista<Persona>& personas, int metrica) {
   }
 }
 
-Persona& Grupo::buscarMasSimilar(int suId, Lista<Persona>& personas) {
-  double minimo = distancias.get(suId, miembros.getAt(0));
-  int idMasSimilar = miembros.getAt(0);
+Lista<Persona>& Grupo::buscarMasSimilar(int suId, Lista<Persona>& personas, int cuantos) {
+  for (int j = 0; j < cuantos; j++) {
 
-  for (int i = 0; i < miembros.getSize(); i++) {
-    int idMiembro = miembros.getAt(i);
+    double minimo = 999999999;
+    int idMasSimilar = -1;
 
-    if (!(idMiembro == suId)) {
-      double d = distancias.get(suId, idMiembro);
+    for (int i = 0; i < miembros.getSize(); i++) {
 
-      if (minimo > d) {
-        minimo = d;
-        idMasSimilar = idMiembro;
-      }
-    } 
+      int idMiembro = miembros.getAt(i);
+
+        if (!(idMiembro == suId) && distancias.get(suId, idMiembro) > 0) {
+
+          double d = distancias.get(suId, idMiembro);
+
+          if (minimo > d) {
+            minimo = d;
+            idMasSimilar = idMiembro;
+          }
+        }
+    }
+
+    if (idMasSimilar != -1) {
+
+      Persona& personaMasSimilar = personas.getAt(idMasSimilar);
+
+      similares.push_back(personaMasSimilar);
+
+      distancias.set(suId, idMasSimilar, -1.0);
+    }
   }
 
-  Persona& personaMasSimilar = personas.getAt(idMasSimilar);
-
-  return personaMasSimilar;
+    return similares;
 }

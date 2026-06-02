@@ -88,7 +88,6 @@ class Matriz {
     int getColumnas() {
       return columnas;
     }
-
     
 };
 

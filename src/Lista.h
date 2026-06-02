@@ -133,6 +133,24 @@ class Lista {
 		return actual->elemento;
 	}
 
+	void ordenar() {
+		if (primera == nullptr) return;
+
+		for (int i = 0; i < size - 1; i++) {
+			for (int j = 0; j < size - i - 1; j++) {
+			Celda* a = getAt(j);
+			Celda* b = getAt(j + 1);
+
+			if (a != nullptr && b != nullptr &&
+				a->data < b->data) { 
+				T* tmp = a->data;
+				a->data = b->data;
+				b->data = tmp;
+				}
+			}
+		}
+	}
+
 
 };
 #endif

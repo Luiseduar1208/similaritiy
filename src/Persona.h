@@ -59,6 +59,7 @@ class Persona{
     Persona& operator=(const Persona&); 
 
 
+
     string getNombre(); /**< Getter del nombre*/
     void setNombre(string); /**< Setter del nombre */
 

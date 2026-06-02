@@ -18,11 +18,11 @@ class Master {
     void recalcular();
     
   public:
-    Master(Lista<Persona>& , int k, int metrica);
+    Master(Lista<Persona>& , int, int);
     ~Master();
 
     void ejecutar();
-    Persona& buscarMasSimilar(string nombre); 
+    Lista<Persona>& buscarMasSimilar(string, int); 
 };
 
 #endif

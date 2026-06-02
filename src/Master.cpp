@@ -116,7 +116,7 @@ void Master::ejecutar() {
   }
 }
 
-Persona& Master::buscarMasSimilar(string nombre) {
+Lista<Persona>& Master::buscarMasSimilar(string nombre, int cuantos) {
   int id = 0;
   for (int i = 0; i < personas.getSize(); i++) {
     if (personas.getAt(i).getNombre() == nombre ) {
@@ -126,6 +126,6 @@ Persona& Master::buscarMasSimilar(string nombre) {
 
   int idxGrupo = asignaciones[id];
   grupos.getAt(idxGrupo).calcularDistancias(personas, metrica);
-  return grupos.getAt(idxGrupo).buscarMasSimilar(id, personas);
+  return grupos.getAt(idxGrupo).buscarMasSimilar(id, personas, cuantos);
   
 }
