@@ -5,6 +5,7 @@
 using namespace std;
 
 /**
+ * @file Persona.h
  * @class Persona
  * @brief Perfil que tiene las respuestas de la persona, su nombre y id en la lista
  */
@@ -57,8 +58,6 @@ class Persona{
      * @param Persona por referencia
      */
     Persona& operator=(const Persona&); 
-
-
 
     string getNombre(); /**< Getter del nombre*/
     void setNombre(string); /**< Setter del nombre */

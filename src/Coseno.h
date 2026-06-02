@@ -3,25 +3,47 @@
 #include "Persona.h"
 #include <cmath>
 
+/**
+ * @file Coseno.h
+ * @class Coseno
+ * @brief Clase que se encarga de calcular la distancia de Coseno
+ */
 template <class T> class Coseno {
     private:
     T distancia; /**<distancia */
 
     public:
-    Coseno(){ // Constructor por omision
+    Coseno(){ /**< Constructor por omision */ 
         distancia = 0;
     }
 
-    Coseno(Persona& persona1, Persona& persona2){ // Constructor que asigna a la distancia el metodo entre dos personas
+    /**
+     * @brief Constructor que recibe dos personas para calcular su distancia
+     * @param Persona por referencia
+     * @param Persona por referencia
+     */
+    Coseno(Persona& persona1, Persona& persona2){
         distancia = calcularDistancia(persona1,persona2);
     }
 
-    T calcularDistancia(Persona& persona1, Persona& persona2){ // Calcula la distancia entre dos perfiles
+    /**
+     * @brief Calcula la distancia entre las dos personas
+     * @param Persona por referencia
+     * @param Persona por referencia
+     * @return Distancia tipo T
+     */
+    T calcularDistancia(Persona& persona1, Persona& persona2){ 
         T dato = 0;
         dato = sumatoria(persona1, persona2);
         return dato;
     }
 
+    /**
+     * @brief Metodo que emula la formula del Coseno 
+     * @param Persona por referencia
+     * @param Persona por referencia
+     * @return total tipo T
+     */
     T sumatoria(Persona& persona1, Persona& persona2) {
         T numerador = 0;
         for (int i = 0; i < CANT; i++) {
@@ -39,6 +61,11 @@ template <class T> class Coseno {
         return total;
     }
 
+    /**
+     * @brief Metodo auxiliar que saca la sumatoria para el denominador
+     * @param Persona por referencia
+     * @return Denominador tipo T
+     */
     T sumatoriaAux(Persona& p) {
         T denominador = 0;
         for (int i = 0; i < CANT; i++) {
