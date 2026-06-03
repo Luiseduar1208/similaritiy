@@ -1,0 +1,57 @@
+\doxysection{Coseno.\+h}
+\hypertarget{Coseno_8h_source}{}\label{Coseno_8h_source}\mbox{\hyperlink{Coseno_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_COSENO}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_COSENO}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Persona_8h}{Persona.h}}"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <cmath>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCoseno}{Coseno}}\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00013\ \ \ \ \ T\ distancia;\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classCoseno_ab15902f6cc9e5bf4929078b5c83d01ef}{Coseno}}()\{\ }
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ distancia\ =\ 0;}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{classCoseno_a1bb37b45b463622cc289dc5e71a607db}{Coseno}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\{}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ distancia\ =\ \mbox{\hyperlink{classCoseno_a61c568c61392625451592e28e03b67d3}{calcularDistancia}}(persona1,persona2);}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00035\ \ \ \ \ T\ \mbox{\hyperlink{classCoseno_a61c568c61392625451592e28e03b67d3}{calcularDistancia}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\{\ }
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ T\ dato\ =\ 0;}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ dato\ =\ \mbox{\hyperlink{classCoseno_aefe8f7a001366b41beb7b2c1c85fc176}{sumatoria}}(persona1,\ persona2);}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ dato;}
+\DoxyCodeLine{00039\ \ \ \ \ \}}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00047\ \ \ \ \ T\ \mbox{\hyperlink{classCoseno_aefe8f7a001366b41beb7b2c1c85fc176}{sumatoria}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\ \{}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ T\ numerador\ =\ 0;}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{Persona_8h_aac6bcd43e055d2a6b1a80c5a90b0b354}{CANT}};\ i++)\ \{}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \ \ \ \ numerador\ +=\ persona1.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i)\ *\ persona2.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i);\ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ T\ denominadorX\ =\ \mbox{\hyperlink{classCoseno_a069ae1ac9e5080f2615c6c1f54229435}{sumatoriaAux}}(persona1);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ T\ denominadorY\ =\ \mbox{\hyperlink{classCoseno_a069ae1ac9e5080f2615c6c1f54229435}{sumatoriaAux}}(persona2);}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ T\ denominador\ =\ sqrt(denominadorX)\ *\ sqrt(denominadorY);}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ T\ total\ =\ 1\ -\/\ (numerador\ /\ denominador);}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ total;}
+\DoxyCodeLine{00062\ \ \ \ \ \}}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00069\ \ \ \ \ T\ \mbox{\hyperlink{classCoseno_a069ae1ac9e5080f2615c6c1f54229435}{sumatoriaAux}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ p)\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ T\ denominador\ =\ 0;}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{Persona_8h_aac6bcd43e055d2a6b1a80c5a90b0b354}{CANT}};\ i++)\ \{}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \ \ \ \ denominador\ +=\ p.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i)\ *\ p.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i);}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ denominador;}
+\DoxyCodeLine{00076\ \ \ \ \ \}}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00078\ \};}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

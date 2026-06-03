@@ -1,0 +1,111 @@
+\doxysection{Lector Class Reference}
+\hypertarget{classLector}{}\label{classLector}\index{Lector@{Lector}}
+
+
+Clase que lee el archivo de las respuestas y crea la lista de personas con su respectivo nombre y respuestas.  
+
+
+
+
+{\ttfamily \#include $<$Lector.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLector_a7221528209b8200128b37ab153641beb}{Lector}} (string)
+\begin{DoxyCompactList}\small\item\em Constructor que recibe el nombre del archivo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLector_aceec8e511aedd4bc6b0d61b3ccbf324c}{cambiar\+Archivo}} (string)
+\begin{DoxyCompactList}\small\item\em Metodo que cambia el archivo si no encontro el original. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classLector_a9a4395def756cba07ed74287b508d635}{eof}} ()
+\begin{DoxyCompactList}\small\item\em Metodo que devuelve 0 si se llgo al final, caso contrario no devuelve 0. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classLector_abe528b209026bcb4377c02a78eb45ced}{is\+Open}} ()
+\begin{DoxyCompactList}\small\item\em Metodo que devuelve un numero != 0 si el archivo esta abierto, caso contrario devuelve 0. \end{DoxyCompactList}\item 
+\Hypertarget{classLector_a35ab5b45e8f08ec75e88b5c2beca03b0}\label{classLector_a35ab5b45e8f08ec75e88b5c2beca03b0} 
+void {\bfseries close} ()
+\begin{DoxyCompactList}\small\item\em Metodo que cierra el archivo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \mbox{\hyperlink{classLector_a2980d9584cf42e8b59026c7f2417f4c8}{cargar\+Lista\+Personas}} ()
+\begin{DoxyCompactList}\small\item\em Metodo que lee el archivo y carga la lista de personas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que lee el archivo de las respuestas y crea la lista de personas con su respectivo nombre y respuestas. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classLector_a7221528209b8200128b37ab153641beb}\label{classLector_a7221528209b8200128b37ab153641beb} 
+\index{Lector@{Lector}!Lector@{Lector}}
+\index{Lector@{Lector}!Lector@{Lector}}
+\doxysubsubsection{\texorpdfstring{Lector()}{Lector()}}
+{\footnotesize\ttfamily Lector\+::\+Lector (\begin{DoxyParamCaption}\item[{string}]{nombre }\end{DoxyParamCaption})}
+
+
+
+Constructor que recibe el nombre del archivo. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Nombre} & tipo string \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classLector_aceec8e511aedd4bc6b0d61b3ccbf324c}\label{classLector_aceec8e511aedd4bc6b0d61b3ccbf324c} 
+\index{Lector@{Lector}!cambiarArchivo@{cambiarArchivo}}
+\index{cambiarArchivo@{cambiarArchivo}!Lector@{Lector}}
+\doxysubsubsection{\texorpdfstring{cambiarArchivo()}{cambiarArchivo()}}
+{\footnotesize\ttfamily void Lector\+::cambiar\+Archivo (\begin{DoxyParamCaption}\item[{string}]{nombre }\end{DoxyParamCaption})}
+
+
+
+Metodo que cambia el archivo si no encontro el original. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Nombre} & tipo string \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classLector_a2980d9584cf42e8b59026c7f2417f4c8}\label{classLector_a2980d9584cf42e8b59026c7f2417f4c8} 
+\index{Lector@{Lector}!cargarListaPersonas@{cargarListaPersonas}}
+\index{cargarListaPersonas@{cargarListaPersonas}!Lector@{Lector}}
+\doxysubsubsection{\texorpdfstring{cargarListaPersonas()}{cargarListaPersonas()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ Lector\+::cargar\+Lista\+Personas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Metodo que lee el archivo y carga la lista de personas. 
+
+\begin{DoxyReturn}{Returns}
+\doxylink{classLista}{Lista} de las personas del archivo 
+\end{DoxyReturn}
+\Hypertarget{classLector_a9a4395def756cba07ed74287b508d635}\label{classLector_a9a4395def756cba07ed74287b508d635} 
+\index{Lector@{Lector}!eof@{eof}}
+\index{eof@{eof}!Lector@{Lector}}
+\doxysubsubsection{\texorpdfstring{eof()}{eof()}}
+{\footnotesize\ttfamily int Lector\+::eof (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Metodo que devuelve 0 si se llgo al final, caso contrario no devuelve 0. 
+
+\begin{DoxyReturn}{Returns}
+Numero tipo int 
+\end{DoxyReturn}
+\Hypertarget{classLector_abe528b209026bcb4377c02a78eb45ced}\label{classLector_abe528b209026bcb4377c02a78eb45ced} 
+\index{Lector@{Lector}!isOpen@{isOpen}}
+\index{isOpen@{isOpen}!Lector@{Lector}}
+\doxysubsubsection{\texorpdfstring{isOpen()}{isOpen()}}
+{\footnotesize\ttfamily int Lector\+::is\+Open (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Metodo que devuelve un numero != 0 si el archivo esta abierto, caso contrario devuelve 0. 
+
+\begin{DoxyReturn}{Returns}
+Numero tipo int 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Lector_8h}{Lector.\+h}}\item 
+Lector.\+cpp\end{DoxyCompactItemize}

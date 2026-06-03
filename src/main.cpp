@@ -7,15 +7,39 @@
 using namespace std;
 
 int main() {
-  cout << "Bienvenido al buscador de similitudes, ingrese la cantidad de grupos que desea hacer (no ingrese mas de 20 o menos de 1): ";
+  cout << "Ingrese el nombre del archivo que desea ejecutar: ";
+  string archivo = "";
+  cin >> archivo;
+
+  Lector l(archivo);
+
+  Lista<Persona> lista = l.cargarListaPersonas();
+
+  while(!l.isOpen()) {
+    cout << "Error: El archivo no se pudo abrir, digite el nombre de nuevo: ";
+    cin >> archivo;
+    l.cambiarArchivo(archivo);
+  }
+  while(lista.getSize() <= 0) {
+    cout << "El archivo está vacío y el programa se detuvo." << endl;
+    return 0;
+  }
+  int cantPersonas = lista.getSize();
+
+  cout << endl;
+
+  cout << "Bienvenido al buscador de similitudes, ingrese la cantidad de grupos que desea hacer, debe ser menor que " << ((cantPersonas / 2) - 1) << " y mayor que 0: " ;
   int k = 0;
   cin >> k;
 
-  while(k > 20 || k == 0) {
+  
+
+
+  while(k > cantPersonas / 2 || k == 0) {
         cout << "Error: la cantidad de grupos sobrepasa el limite o es cero, vuelva a ingresar la cantidad: ";
         cin >> k;
     }
-  
+  cout << endl;
   cout << "Advertencia: Digite el nombre correctamente, o si no el programa no lo puede encontrar" << endl;
   cout << endl;
   cout << "Ingrese la persona a la que quiere buscar quien es mas parecido: " ;
@@ -23,6 +47,7 @@ int main() {
   string nombre = "";
   cin >> nombre;
   
+  cout << endl;
 
   cout << "El programa cuenta con 4 metricas posibles para calcular. De ellas debe elegir el numero de la que desea ejecutar" << endl;
   cout << "1. Distancia de Hamming" << endl << "2. Distancia de Manhattan (Geometria del taxista)"<< endl << "3. Distancia del Coseno" << endl << "4. Distancia Euclidiana" << endl;
@@ -35,19 +60,7 @@ int main() {
       cin >> metrica;
   }
 
-  cout << "Ingrese el nombre del archivo que desea ejecutar: ";
-  string archivo = "";
-  cin >> archivo;
-
-  Lector l(archivo);
-
-  while(!l.isOpen()) {
-    cout << "Error: El archivo no se pudo abrir, digite el nombre de nuevo: ";
-    cin >> archivo;
-    l.cambiarArchivo(archivo);
-  }
-
-  Lista<Persona> lista = l.cargarListaPersonas();
+  cout << endl;
 
   cout << "Ingrese cuantas personas desea buscar similares a usted: ";
   int cuantos = 0;
@@ -59,6 +72,7 @@ int main() {
       cin >> cuantos;
   }
 
+  cout << endl;
 
   Master m(lista, k, metrica);
 
@@ -73,7 +87,7 @@ int main() {
     cout << similar.getAt(i).getNombre() << endl;
 
   }
-  
+  cout << endl;
 
   return 0;
 }

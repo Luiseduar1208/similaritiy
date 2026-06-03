@@ -1,0 +1,153 @@
+\doxysection{Persona Class Reference}
+\hypertarget{classPersona}{}\label{classPersona}\index{Persona@{Persona}}
+
+
+Perfil que tiene las respuestas de la persona, su nombre y id en la lista.  
+
+
+
+
+{\ttfamily \#include $<$Persona.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classPersona_a7c397bbb298be9104191122f6383b643}\label{classPersona_a7c397bbb298be9104191122f6383b643} 
+{\bfseries Persona} ()
+\begin{DoxyCompactList}\small\item\em Constructor por omision. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classPersona_a014ac1d635fb55cabb5af8db35aeeae9}{Persona}} (string, int\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Constructor que recibe un nombre y vector para inicializar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classPersona_a2e9cd6fc7b315b43bd78aa094b5ab4ae}{Persona}} (double \texorpdfstring{$\ast$}{*}respuestas)
+\begin{DoxyCompactList}\small\item\em A base de un centroide crea una persona nueava. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classPersona_a69a48de90c22215d9405e9f136d83981}{Persona}} (const \mbox{\hyperlink{classPersona}{Persona}} \&)
+\begin{DoxyCompactList}\small\item\em Constructor por copia. \end{DoxyCompactList}\item 
+\Hypertarget{classPersona_aa7bba61c41b05166827eb1fbfc5ee0a9}\label{classPersona_aa7bba61c41b05166827eb1fbfc5ee0a9} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Persona} ()
+\begin{DoxyCompactList}\small\item\em Destruye las respuestas. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classPersona}{Persona}} \& \mbox{\hyperlink{classPersona_a8f0c32983e1c61e156cf573ff5b01517}{operator=}} (const \mbox{\hyperlink{classPersona}{Persona}} \&)
+\begin{DoxyCompactList}\small\item\em Sobrecarga del operador de asignacion. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{classPersona_aa4b9145dd6f2fcef67aef551ab30be06}{get\+Nombre}} ()
+\item 
+void \mbox{\hyperlink{classPersona_a815122dcd9e9fcc77deeba9a86b2f4eb}{set\+Nombre}} (string)
+\item 
+void \mbox{\hyperlink{classPersona_a31e6850e86b24233bfbbae122fb91916}{set\+Respuestas}} (int \texorpdfstring{$\ast$}{*})
+\item 
+int \mbox{\hyperlink{classPersona_ab400d0d0d75f478d4fe5397875f1f97d}{get\+Id}} ()
+\item 
+void \mbox{\hyperlink{classPersona_ab7819ef2e95ff225ec058e787ba32faa}{set\+Id}} (int)
+\item 
+int \mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{get\+At}} (int)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Perfil que tiene las respuestas de la persona, su nombre y id en la lista. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classPersona_a014ac1d635fb55cabb5af8db35aeeae9}\label{classPersona_a014ac1d635fb55cabb5af8db35aeeae9} 
+\index{Persona@{Persona}!Persona@{Persona}}
+\index{Persona@{Persona}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{Persona()}{Persona()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily Persona\+::\+Persona (\begin{DoxyParamCaption}\item[{string}]{nombre,  }\item[{int}]{respuestas\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
+
+
+
+Constructor que recibe un nombre y vector para inicializar. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em String} & nombre \\
+\hline
+{\em int\mbox{[}$\,$\mbox{]}} & vector con las respuestas \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classPersona_a2e9cd6fc7b315b43bd78aa094b5ab4ae}\label{classPersona_a2e9cd6fc7b315b43bd78aa094b5ab4ae} 
+\index{Persona@{Persona}!Persona@{Persona}}
+\index{Persona@{Persona}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{Persona()}{Persona()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily Persona\+::\+Persona (\begin{DoxyParamCaption}\item[{double \texorpdfstring{$\ast$}{*}}]{respuestas }\end{DoxyParamCaption})}
+
+
+
+A base de un centroide crea una persona nueava. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Puntero} & de double que tiene un vector \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classPersona_a69a48de90c22215d9405e9f136d83981}\label{classPersona_a69a48de90c22215d9405e9f136d83981} 
+\index{Persona@{Persona}!Persona@{Persona}}
+\index{Persona@{Persona}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{Persona()}{Persona()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily Persona\+::\+Persona (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classPersona}{Persona}} \&}]{otra }\end{DoxyParamCaption})}
+
+
+
+Constructor por copia. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classPersona}{Persona}} & por referencia \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classPersona_a628b88fba520bbdb3d9693b9af06089a}\label{classPersona_a628b88fba520bbdb3d9693b9af06089a} 
+\index{Persona@{Persona}!getAt@{getAt}}
+\index{getAt@{getAt}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{getAt()}{getAt()}}
+{\footnotesize\ttfamily int Persona\+::get\+At (\begin{DoxyParamCaption}\item[{int}]{i }\end{DoxyParamCaption})}
+
+Getter de una respuesta en especifico \Hypertarget{classPersona_ab400d0d0d75f478d4fe5397875f1f97d}\label{classPersona_ab400d0d0d75f478d4fe5397875f1f97d} 
+\index{Persona@{Persona}!getId@{getId}}
+\index{getId@{getId}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily int Persona\+::get\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Getter del Id \Hypertarget{classPersona_aa4b9145dd6f2fcef67aef551ab30be06}\label{classPersona_aa4b9145dd6f2fcef67aef551ab30be06} 
+\index{Persona@{Persona}!getNombre@{getNombre}}
+\index{getNombre@{getNombre}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{getNombre()}{getNombre()}}
+{\footnotesize\ttfamily string Persona\+::get\+Nombre (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Getter del nombre \Hypertarget{classPersona_a8f0c32983e1c61e156cf573ff5b01517}\label{classPersona_a8f0c32983e1c61e156cf573ff5b01517} 
+\index{Persona@{Persona}!operator=@{operator=}}
+\index{operator=@{operator=}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classPersona}{Persona}} \& Persona\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classPersona}{Persona}} \&}]{otra }\end{DoxyParamCaption})}
+
+
+
+Sobrecarga del operador de asignacion. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classPersona}{Persona}} & por referencia \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classPersona_ab7819ef2e95ff225ec058e787ba32faa}\label{classPersona_ab7819ef2e95ff225ec058e787ba32faa} 
+\index{Persona@{Persona}!setId@{setId}}
+\index{setId@{setId}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{setId()}{setId()}}
+{\footnotesize\ttfamily void Persona\+::set\+Id (\begin{DoxyParamCaption}\item[{int}]{i }\end{DoxyParamCaption})}
+
+Setter del Id \Hypertarget{classPersona_a815122dcd9e9fcc77deeba9a86b2f4eb}\label{classPersona_a815122dcd9e9fcc77deeba9a86b2f4eb} 
+\index{Persona@{Persona}!setNombre@{setNombre}}
+\index{setNombre@{setNombre}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{setNombre()}{setNombre()}}
+{\footnotesize\ttfamily void Persona\+::set\+Nombre (\begin{DoxyParamCaption}\item[{string}]{nombre }\end{DoxyParamCaption})}
+
+Setter del nombre \Hypertarget{classPersona_a31e6850e86b24233bfbbae122fb91916}\label{classPersona_a31e6850e86b24233bfbbae122fb91916} 
+\index{Persona@{Persona}!setRespuestas@{setRespuestas}}
+\index{setRespuestas@{setRespuestas}!Persona@{Persona}}
+\doxysubsubsection{\texorpdfstring{setRespuestas()}{setRespuestas()}}
+{\footnotesize\ttfamily void Persona\+::set\+Respuestas (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{new\+Ans }\end{DoxyParamCaption})}
+
+Setter de las respuestas 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Persona_8h}{Persona.\+h}}\item 
+Persona.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,136 @@
+\doxysection{Matriz Class Reference}
+\hypertarget{classMatriz}{}\label{classMatriz}\index{Matriz@{Matriz}}
+
+
+Plantilla de matriz que tiene elementos de tipo T.  
+
+
+
+
+{\ttfamily \#include $<$Matriz.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}} ()
+\item 
+\mbox{\hyperlink{classMatriz_a342eb30188e7c0a357da438286cb9651}{Matriz}} (int square)
+\item 
+\mbox{\hyperlink{classMatriz_abc8aa65453722ea179e05a83f905382d}{Matriz}} (int row, int col)
+\item 
+\mbox{\hyperlink{classMatriz_a03c136660818b05f8fc1a32a5d18bd05}{Matriz}} (\mbox{\hyperlink{classMatriz}{Matriz}} \&other)
+\item 
+\mbox{\hyperlink{classMatriz_a2092b7a289ecec369e1da407d5839f5a}{\texorpdfstring{$\sim$}{\string~}\+Matriz}} ()
+\item 
+\mbox{\hyperlink{classMatriz}{Matriz}} \& \mbox{\hyperlink{classMatriz_a36056ed7574cf931134b3ff0277a9de8}{operator=}} (const \mbox{\hyperlink{classMatriz}{Matriz}} \&other)
+\begin{DoxyCompactList}\small\item\em Sobrecarga del operador de asignacion. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMatriz}{Matriz}} \& \mbox{\hyperlink{classMatriz_a346d12a11801ca4f70bd0894ba41c4ad}{set}} (int r, int c, T dato)
+\begin{DoxyCompactList}\small\item\em Metodo que hace set del dato un una casilla. \end{DoxyCompactList}\item 
+T \mbox{\hyperlink{classMatriz_a50b4fe678cd8b48adfa8f3543f9d1c26}{get}} (int r, int c)
+\item 
+int \mbox{\hyperlink{classMatriz_ad37b520e052d97d27700b38c164a40cd}{get\+Filas}} ()
+\item 
+int \mbox{\hyperlink{classMatriz_ab3f5136ad19e2caa059d3cdd3a00067b}{get\+Columnas}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Plantilla de matriz que tiene elementos de tipo T. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}\label{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Constructor por omision\Hypertarget{classMatriz_a342eb30188e7c0a357da438286cb9651}\label{classMatriz_a342eb30188e7c0a357da438286cb9651} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}\item[{int}]{square }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<}Constructor de matriz cuadrada\Hypertarget{classMatriz_abc8aa65453722ea179e05a83f905382d}\label{classMatriz_abc8aa65453722ea179e05a83f905382d} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}\item[{int}]{row,  }\item[{int}]{col }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Constructor de matriz con filas y columnas diferentes\Hypertarget{classMatriz_a03c136660818b05f8fc1a32a5d18bd05}\label{classMatriz_a03c136660818b05f8fc1a32a5d18bd05} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classMatriz}{Matriz}} \&}]{other }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Constructor por copia\Hypertarget{classMatriz_a2092b7a289ecec369e1da407d5839f5a}\label{classMatriz_a2092b7a289ecec369e1da407d5839f5a} 
+\index{Matriz@{Matriz}!````~Matriz@{\texorpdfstring{$\sim$}{\string~}Matriz}}
+\index{````~Matriz@{\texorpdfstring{$\sim$}{\string~}Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Matriz()}{\string~Matriz()}}
+{\footnotesize\ttfamily Matriz\+::\texorpdfstring{$\sim$}{\string~}\+Matriz (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Destructor de la matriz
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMatriz_a50b4fe678cd8b48adfa8f3543f9d1c26}\label{classMatriz_a50b4fe678cd8b48adfa8f3543f9d1c26} 
+\index{Matriz@{Matriz}!get@{get}}
+\index{get@{get}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily T Matriz\+::get (\begin{DoxyParamCaption}\item[{int}]{r,  }\item[{int}]{c }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Get del dato en una casilla\Hypertarget{classMatriz_ab3f5136ad19e2caa059d3cdd3a00067b}\label{classMatriz_ab3f5136ad19e2caa059d3cdd3a00067b} 
+\index{Matriz@{Matriz}!getColumnas@{getColumnas}}
+\index{getColumnas@{getColumnas}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{getColumnas()}{getColumnas()}}
+{\footnotesize\ttfamily int Matriz\+::get\+Columnas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Get de las columnas de la matriz\Hypertarget{classMatriz_ad37b520e052d97d27700b38c164a40cd}\label{classMatriz_ad37b520e052d97d27700b38c164a40cd} 
+\index{Matriz@{Matriz}!getFilas@{getFilas}}
+\index{getFilas@{getFilas}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{getFilas()}{getFilas()}}
+{\footnotesize\ttfamily int Matriz\+::get\+Filas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Get de las filas de la matriz\Hypertarget{classMatriz_a36056ed7574cf931134b3ff0277a9de8}\label{classMatriz_a36056ed7574cf931134b3ff0277a9de8} 
+\index{Matriz@{Matriz}!operator=@{operator=}}
+\index{operator=@{operator=}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMatriz}{Matriz}} \& Matriz\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classMatriz}{Matriz}} \&}]{other }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sobrecarga del operador de asignacion. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classMatriz}{Matriz}} & por referencia \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia a si mismo 
+\end{DoxyReturn}
+\Hypertarget{classMatriz_a346d12a11801ca4f70bd0894ba41c4ad}\label{classMatriz_a346d12a11801ca4f70bd0894ba41c4ad} 
+\index{Matriz@{Matriz}!set@{set}}
+\index{set@{set}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{set()}{set()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMatriz}{Matriz}} \& Matriz\+::set (\begin{DoxyParamCaption}\item[{int}]{r,  }\item[{int}]{c,  }\item[{T}]{dato }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Metodo que hace set del dato un una casilla. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em R} & tipo int \\
+\hline
+{\em C} & tipo int \\
+\hline
+{\em Dato} & tipo T \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia a si mismo 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Matriz_8h}{Matriz.\+h}}\end{DoxyCompactItemize}

@@ -1,0 +1,34 @@
+\doxysection{Master.\+h}
+\hypertarget{Master_8h_source}{}\label{Master_8h_source}\mbox{\hyperlink{Master_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_MASTER}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_MASTER}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Lista_8h}{Lista.h}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Persona_8h}{Persona.h}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Grupo_8h}{Grupo.h}}"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMaster}{Master}}\ \{}
+\DoxyCodeLine{00014\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<Grupo>}}\ grupos;\ }
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<Persona>}}\&\ personas;\ }
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{int}\ k;\ }
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{int}\ metrica;\ }
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{int}*\ asignaciones;\ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{void}\ inicializar();}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{int}\ asignar();}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ recalcular();}
+\DoxyCodeLine{00035\ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00037\ \ \ \ \ \mbox{\hyperlink{classMaster}{Master}}(\mbox{\hyperlink{classLista}{Lista<Persona>}}\&\ ,\ \textcolor{keywordtype}{int},\ \textcolor{keywordtype}{int});\ }
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{classMaster_a20f70958ed75532ba672af1b780f59eb}{\string~Master}}();\ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMaster_a291498e2ab8698ab30f14bad8521a161}{ejecutar}}();}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00051\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<Persona>}}\&\ \mbox{\hyperlink{classMaster_a41f502f677631c93dd99deca7bc06009}{buscarMasSimilar}}(\textcolor{keywordtype}{string},\ \textcolor{keywordtype}{int});\ }
+\DoxyCodeLine{00052\ \};}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

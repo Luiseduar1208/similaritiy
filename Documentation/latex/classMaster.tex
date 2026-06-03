@@ -1,0 +1,70 @@
+\doxysection{Master Class Reference}
+\hypertarget{classMaster}{}\label{classMaster}\index{Master@{Master}}
+
+
+Clase que actua como un app que se ejecuta en el main.  
+
+
+
+
+{\ttfamily \#include $<$Master.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMaster_adfed3aeeb09da4e7cac3e35a250d97c7}{Master}} (\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&, int, int)
+\item 
+\mbox{\hyperlink{classMaster_a20f70958ed75532ba672af1b780f59eb}{\texorpdfstring{$\sim$}{\string~}\+Master}} ()
+\item 
+\Hypertarget{classMaster_a291498e2ab8698ab30f14bad8521a161}\label{classMaster_a291498e2ab8698ab30f14bad8521a161} 
+void {\bfseries ejecutar} ()
+\begin{DoxyCompactList}\small\item\em Ejecuta los metodos incializar(), asignar(), recalcular() \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \& \mbox{\hyperlink{classMaster_a41f502f677631c93dd99deca7bc06009}{buscar\+Mas\+Similar}} (string, int)
+\begin{DoxyCompactList}\small\item\em A partir del grupo busca los mas parecidos al nombre digitado. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que actua como un app que se ejecuta en el main. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMaster_adfed3aeeb09da4e7cac3e35a250d97c7}\label{classMaster_adfed3aeeb09da4e7cac3e35a250d97c7} 
+\index{Master@{Master}!Master@{Master}}
+\index{Master@{Master}!Master@{Master}}
+\doxysubsubsection{\texorpdfstring{Master()}{Master()}}
+{\footnotesize\ttfamily Master\+::\+Master (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&}]{personas,  }\item[{int}]{k,  }\item[{int}]{metrica }\end{DoxyParamCaption})}
+
+Constructor que recibe una lista, la cantidad de grupos y la metrica \Hypertarget{classMaster_a20f70958ed75532ba672af1b780f59eb}\label{classMaster_a20f70958ed75532ba672af1b780f59eb} 
+\index{Master@{Master}!````~Master@{\texorpdfstring{$\sim$}{\string~}Master}}
+\index{````~Master@{\texorpdfstring{$\sim$}{\string~}Master}!Master@{Master}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Master()}{\string~Master()}}
+{\footnotesize\ttfamily Master\+::\texorpdfstring{$\sim$}{\string~}\+Master (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Destructor del \doxylink{classMaster}{Master} 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMaster_a41f502f677631c93dd99deca7bc06009}\label{classMaster_a41f502f677631c93dd99deca7bc06009} 
+\index{Master@{Master}!buscarMasSimilar@{buscarMasSimilar}}
+\index{buscarMasSimilar@{buscarMasSimilar}!Master@{Master}}
+\doxysubsubsection{\texorpdfstring{buscarMasSimilar()}{buscarMasSimilar()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \& Master\+::buscar\+Mas\+Similar (\begin{DoxyParamCaption}\item[{string}]{nombre,  }\item[{int}]{cuantos }\end{DoxyParamCaption})}
+
+
+
+A partir del grupo busca los mas parecidos al nombre digitado. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Nombre} & de la persona que digita el usuario, de tipo string \\
+\hline
+{\em Cantidad} & de grupos tipo int \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia a la lista de personas 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Master_8h}{Master.\+h}}\item 
+Master.\+cpp\end{DoxyCompactItemize}

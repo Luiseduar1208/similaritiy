@@ -1,0 +1,188 @@
+\doxysection{Lista Class Reference}
+\hypertarget{classLista}{}\label{classLista}\index{Lista@{Lista}}
+
+
+Plantilla de lista doblemente enlazada que saca al mayor.  
+
+
+
+
+{\ttfamily \#include $<$Lista.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLista_a1f668b36909182ef1360b48503529a31}{Lista}} ()
+\item 
+\mbox{\hyperlink{classLista_a4d7394b2728a00ad8404965b2e15d096}{\texorpdfstring{$\sim$}{\string~}\+Lista}} ()
+\item 
+\mbox{\hyperlink{classLista_ab1e432edeceec5cfdfe7777e1eedd165}{Lista}} (const \mbox{\hyperlink{classLista}{Lista}} \&otra)
+\begin{DoxyCompactList}\small\item\em Constructor por copia. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLista}{Lista}} \& \mbox{\hyperlink{classLista_a8e15d78e45d53ef28d3da4f17b245ebc}{operator=}} (const \mbox{\hyperlink{classLista}{Lista}} \&otra)
+\begin{DoxyCompactList}\small\item\em Sobrecarga del operador de asignacion. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLista}{Lista}} \& \mbox{\hyperlink{classLista_a56ed69b93404ab3fad9852a127ea0a45}{push\+\_\+back}} (T elemento)
+\begin{DoxyCompactList}\small\item\em Agrega un nuevo elemento a la lista que entra como primero. \end{DoxyCompactList}\item 
+\Hypertarget{classLista_a5bece8ad206f5e6497f8cc23419ed051}\label{classLista_a5bece8ad206f5e6497f8cc23419ed051} 
+void {\bfseries pop} ()
+\begin{DoxyCompactList}\small\item\em Saca al primero de la lista, el segundo se vuelve el primero Si no hay segunda la lista queda nula. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classLista_a0de782b948cb57cfd175df5be06c93d8}{is\+Empty}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve 0 si la lista no esta vacia, caso contratio x != 0. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classLista_a8aa86fb2487cf9cb9167da8853ca3302}{get\+Size}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve la cantidad de elementos en la lista. \end{DoxyCompactList}\item 
+T \& \mbox{\hyperlink{classLista_a8ede50ec33a076d65630b0d264bb00cc}{get\+At}} (int idx)
+\begin{DoxyCompactList}\small\item\em Devuelve el elemento de una celda en especifico mediante su id. \end{DoxyCompactList}\item 
+\Hypertarget{classLista_a93eac640bf43e07294a86b801050106c}\label{classLista_a93eac640bf43e07294a86b801050106c} 
+void {\bfseries ordenar} ()
+\begin{DoxyCompactList}\small\item\em Metodo que ordena la lista de mayor a menor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+ostream \& \mbox{\hyperlink{classLista_a4deb023fefb7e66a1cdf377515dec5d6}{operator$<$$<$}} (ostream \&salida, \mbox{\hyperlink{classLista}{Lista}} \&lista)
+\begin{DoxyCompactList}\small\item\em Sobrecarga del operador de insercion para imprimir la lista. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Plantilla de lista doblemente enlazada que saca al mayor. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classLista_a1f668b36909182ef1360b48503529a31}\label{classLista_a1f668b36909182ef1360b48503529a31} 
+\index{Lista@{Lista}!Lista@{Lista}}
+\index{Lista@{Lista}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{Lista()}{Lista()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Lista\+::\+Lista (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Constructor por omision\Hypertarget{classLista_a4d7394b2728a00ad8404965b2e15d096}\label{classLista_a4d7394b2728a00ad8404965b2e15d096} 
+\index{Lista@{Lista}!````~Lista@{\texorpdfstring{$\sim$}{\string~}Lista}}
+\index{````~Lista@{\texorpdfstring{$\sim$}{\string~}Lista}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Lista()}{\string~Lista()}}
+{\footnotesize\ttfamily Lista\+::\texorpdfstring{$\sim$}{\string~}\+Lista (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\texorpdfstring{$<$}{<} Destructor de \doxylink{classLista}{Lista}\Hypertarget{classLista_ab1e432edeceec5cfdfe7777e1eedd165}\label{classLista_ab1e432edeceec5cfdfe7777e1eedd165} 
+\index{Lista@{Lista}!Lista@{Lista}}
+\index{Lista@{Lista}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{Lista()}{Lista()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Lista\+::\+Lista (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classLista}{Lista}} \&}]{otra }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor por copia. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classLista}{Lista}} & por referencia \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classLista_a8ede50ec33a076d65630b0d264bb00cc}\label{classLista_a8ede50ec33a076d65630b0d264bb00cc} 
+\index{Lista@{Lista}!getAt@{getAt}}
+\index{getAt@{getAt}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{getAt()}{getAt()}}
+{\footnotesize\ttfamily T \& Lista\+::get\+At (\begin{DoxyParamCaption}\item[{int}]{idx }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Devuelve el elemento de una celda en especifico mediante su id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Indice} & tipo int \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Dato tipo T 
+\end{DoxyReturn}
+\Hypertarget{classLista_a8aa86fb2487cf9cb9167da8853ca3302}\label{classLista_a8aa86fb2487cf9cb9167da8853ca3302} 
+\index{Lista@{Lista}!getSize@{getSize}}
+\index{getSize@{getSize}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{getSize()}{getSize()}}
+{\footnotesize\ttfamily int Lista\+::get\+Size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Devuelve la cantidad de elementos en la lista. 
+
+\begin{DoxyReturn}{Returns}
+Numero tipo int 
+\end{DoxyReturn}
+\Hypertarget{classLista_a0de782b948cb57cfd175df5be06c93d8}\label{classLista_a0de782b948cb57cfd175df5be06c93d8} 
+\index{Lista@{Lista}!isEmpty@{isEmpty}}
+\index{isEmpty@{isEmpty}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{isEmpty()}{isEmpty()}}
+{\footnotesize\ttfamily int Lista\+::is\+Empty (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Devuelve 0 si la lista no esta vacia, caso contratio x != 0. 
+
+\begin{DoxyReturn}{Returns}
+Numero tipo int 
+\end{DoxyReturn}
+\Hypertarget{classLista_a8e15d78e45d53ef28d3da4f17b245ebc}\label{classLista_a8e15d78e45d53ef28d3da4f17b245ebc} 
+\index{Lista@{Lista}!operator=@{operator=}}
+\index{operator=@{operator=}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLista}{Lista}} \& Lista\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classLista}{Lista}} \&}]{otra }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sobrecarga del operador de asignacion. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classLista}{Lista}} & por referencia \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia a si mismo 
+\end{DoxyReturn}
+\Hypertarget{classLista_a56ed69b93404ab3fad9852a127ea0a45}\label{classLista_a56ed69b93404ab3fad9852a127ea0a45} 
+\index{Lista@{Lista}!push\_back@{push\_back}}
+\index{push\_back@{push\_back}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{push\_back()}{push\_back()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLista}{Lista}} \& Lista\+::push\+\_\+back (\begin{DoxyParamCaption}\item[{T}]{elemento }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Agrega un nuevo elemento a la lista que entra como primero. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Elemento} & de tipo T \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia a si mismo 
+\end{DoxyReturn}
+
+
+\doxysubsection{Friends And Related Symbol Documentation}
+\Hypertarget{classLista_a4deb023fefb7e66a1cdf377515dec5d6}\label{classLista_a4deb023fefb7e66a1cdf377515dec5d6} 
+\index{Lista@{Lista}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!Lista@{Lista}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$}{operator<<}}
+{\footnotesize\ttfamily ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{ostream \&}]{salida,  }\item[{\mbox{\hyperlink{classLista}{Lista}} \&}]{lista }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+Sobrecarga del operador de insercion para imprimir la lista. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Referencia} & al flujo de salida \\
+\hline
+{\em Referencia} & a la lita por imprimir \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia al flujo de salida para imprimir la lista 
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+Al ser una funcion friend, no pertenece a la clase pero tiene acceso a sus atributos 
+\end{DoxyNote}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Lista_8h}{Lista.\+h}}\end{DoxyCompactItemize}

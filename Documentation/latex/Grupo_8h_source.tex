@@ -1,0 +1,50 @@
+\doxysection{Grupo.\+h}
+\hypertarget{Grupo_8h_source}{}\label{Grupo_8h_source}\mbox{\hyperlink{Grupo_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ GRUPOS\_PROYECTO\ }}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ GRUPOS\_PROYECTO}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Lista_8h}{Lista.h}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Persona_8h}{Persona.h}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Matriz_8h}{Matriz.h}}"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classGrupo}{Grupo}}\ \{}
+\DoxyCodeLine{00015\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<int>}}\ miembros;\ }
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{double}*\ centroide;\ }
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classMatriz}{Matriz<double>}}\ distancias;\ }
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<Persona>}}\ similares;\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ clone(\textcolor{keyword}{const}\ \mbox{\hyperlink{classGrupo}{Grupo}}\&);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ init();}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ lib();}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{classGrupo_a70d129be3d6d90ddbdb367b307c42695}{Grupo}}();\ }
+\DoxyCodeLine{00041\ \ \ \ \ \mbox{\hyperlink{classGrupo_ac0a18d5e4c7dec04b5bb75bdb020da86}{\string~Grupo}}();\ }
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{classGrupo_a70d129be3d6d90ddbdb367b307c42695}{Grupo}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classGrupo}{Grupo}}\&);\ }
+\DoxyCodeLine{00049\ \ \ \ \ \mbox{\hyperlink{classGrupo}{Grupo}}\&\ \mbox{\hyperlink{classGrupo_a743ae5e70ffa0680324df31a5e48312f}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classGrupo}{Grupo}}\&);\ }
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classGrupo_af53b6facc998bc94f6b1300e7d803e27}{addMiembro}}(\textcolor{keywordtype}{int});}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classGrupo_ab432513d82389ba365a8c906ba32ad64}{limpiarMiembros}}();}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<int>}}\&\ \mbox{\hyperlink{classGrupo_aa62e8aee2b51038420fdfdcfac1ba025}{getMiembros}}();\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classGrupo_ac7a598815d22bb0690b1f83175c0aaad}{getCantMiembros}}();\ }
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordtype}{double}*\ getCentroide();\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classGrupo_ad40e0d363264d074e467b744335d1b3f}{setCentroide}}(\textcolor{keywordtype}{double}*);\ }
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classGrupo_a6cee54c1f789fbc015aecf11300ddddc}{recalcularCentroide}}(\mbox{\hyperlink{classLista}{Lista<Persona>}}\&\ );\ }
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classGrupo_ae4489ffa502dd9f90684d0384e7a049d}{calcularUnaDistancia}}(\mbox{\hyperlink{classPersona}{Persona}}\&,\ \mbox{\hyperlink{classPersona}{Persona}}\&,\ \textcolor{keywordtype}{int});}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classGrupo_a7ba3d6c99f5a2e9e10b1c6bcb10094ab}{calcularDistancias}}(\mbox{\hyperlink{classLista}{Lista<Persona>}}\&,\ \textcolor{keywordtype}{int});}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00097\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista<Persona>}}\&\ \mbox{\hyperlink{classGrupo_a56bdeeaf84493694010bed3fcc885979}{buscarMasSimilar}}(\textcolor{keywordtype}{int},\ \mbox{\hyperlink{classLista}{Lista<Persona>}}\&,\ \textcolor{keywordtype}{int});}
+\DoxyCodeLine{00098\ \};}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00100\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

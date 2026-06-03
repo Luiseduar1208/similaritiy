@@ -1,0 +1,105 @@
+\doxysection{Matriz.\+h}
+\hypertarget{Matriz_8h_source}{}\label{Matriz_8h_source}\mbox{\hyperlink{Matriz_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MATRIZ}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MATRIZ}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMatriz}{Matriz}}\ \{}
+\DoxyCodeLine{00012\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00013\ \ \ \ \ T**\ m;\ }
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{int}\ filas;\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ columnas;\ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ \_init(\textcolor{keywordtype}{int}\ row,\ \textcolor{keywordtype}{int}\ col)\ \{}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \ \ filas\ =\ row;}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ columnas\ =\ col;}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \ \ m\ =\ \textcolor{keyword}{new}\ T*[row];}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ row;\ i++)\ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ m[i]\ =\ \textcolor{keyword}{new}\ T[col];}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00032\ \ \ \ \ \}}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \_liberate()\ \{}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ filas;\ i++)\{}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}[]\ m[i];}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \textcolor{keyword}{delete}[]\ m;}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \ \ \ \ \}}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{void}\ clone(\textcolor{keyword}{const}\ \mbox{\hyperlink{classMatriz}{Matriz}}\&\ other)\ \{}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ this-\/>\_init(other.filas,\ other.columnas);}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ this-\/>filas\ =\ other.filas;}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ this-\/>columnas\ =\ other.columnas;}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ other.filas;\ i++)\ \{}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ j\ =\ 0;\ j\ <\ other.columnas;\ j++)\ \{}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ this-\/>m[i][j]\ =\ other.m[i][j];}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00061\ \ \ \ \ \}\ }
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00063\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00064\ \ \ \ \ \mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}}()\ \{\ }
+\DoxyCodeLine{00065\ \ \ \ \ \ \ this-\/>filas\ =\ 0;}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ this-\/>columnas\ =\ 0;}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ this-\/>m\ =\ 0;}
+\DoxyCodeLine{00068\ \ \ \ \ \}}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \ \ \mbox{\hyperlink{classMatriz_a342eb30188e7c0a357da438286cb9651}{Matriz}}(\textcolor{keywordtype}{int}\ square)\ \{\ }
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \_init(square,\ square);}
+\DoxyCodeLine{00073\ \ \ \ \ \}}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ \ \ \ \ \mbox{\hyperlink{classMatriz_abc8aa65453722ea179e05a83f905382d}{Matriz}}(\textcolor{keywordtype}{int}\ row,\ \textcolor{keywordtype}{int}\ col)\ \{\ }
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \_init(row,\ col);}
+\DoxyCodeLine{00077\ \ \ \ \ \}}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ \ \ \ \ \mbox{\hyperlink{classMatriz_a03c136660818b05f8fc1a32a5d18bd05}{Matriz}}(\mbox{\hyperlink{classMatriz}{Matriz}}\&\ other)\ \{\ }
+\DoxyCodeLine{00080\ \ \ \ \ \ \ clone(other);}
+\DoxyCodeLine{00081\ \ \ \ \ \}}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \ \ \ \ \mbox{\hyperlink{classMatriz_a2092b7a289ecec369e1da407d5839f5a}{\string~Matriz}}()\ \{\ }
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \_liberate();}
+\DoxyCodeLine{00085\ \ \ \ \ \}}
+\DoxyCodeLine{00086\ }
+\DoxyCodeLine{00092\ \ \ \ \ \mbox{\hyperlink{classMatriz}{Matriz}}\&\ \mbox{\hyperlink{classMatriz_a36056ed7574cf931134b3ff0277a9de8}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classMatriz}{Matriz}}\&\ other)\ \{}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \textcolor{keywordflow}{if}(m)\ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ this-\/>\_liberate();}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00097\ \ \ \ \ \ \ this-\/>clone\ (other);}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00100\ \ \ \ \ \}}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00109\ \ \ \ \ \mbox{\hyperlink{classMatriz}{Matriz}}\&\ \mbox{\hyperlink{classMatriz_a346d12a11801ca4f70bd0894ba41c4ad}{set}}(\textcolor{keywordtype}{int}\ r,\ \textcolor{keywordtype}{int}\ c,\ T\ dato)\ \{\ }
+\DoxyCodeLine{00110\ \ \ \ \ \ \ m[r][c]\ =\ dato;}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00112\ \ \ \ \ \}}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00114\ \ \ \ \ T\ \mbox{\hyperlink{classMatriz_a50b4fe678cd8b48adfa8f3543f9d1c26}{get}}(\textcolor{keywordtype}{int}\ r,\ \textcolor{keywordtype}{int}\ c)\ \{\ }
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ m[r][c];}
+\DoxyCodeLine{00116\ \ \ \ \ \}}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classMatriz_ad37b520e052d97d27700b38c164a40cd}{getFilas}}()\ \{\ }
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ filas;}
+\DoxyCodeLine{00120\ \ \ \ \ \}}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00122\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classMatriz_ab3f5136ad19e2caa059d3cdd3a00067b}{getColumnas}}()\ \{\ }
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ columnas;}
+\DoxyCodeLine{00124\ \ \ \ \ \}}
+\DoxyCodeLine{00125\ \ \ \ \ }
+\DoxyCodeLine{00126\ \};}
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00128\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00130\ }
+
+\end{DoxyCode}

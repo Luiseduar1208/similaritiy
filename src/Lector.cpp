@@ -34,7 +34,10 @@ int Lector::eof(){
 Persona Lector::leerPersonaAux(int i) {
   Persona p;
   string linea;
-  if (getline(archivo, linea)) {
+
+  while (getline(archivo, linea) && linea.empty());
+
+  if (!linea.empty()) {
     stringstream ss(linea);
     char name[100];
     ss.getline(name, 100, ',');
@@ -49,9 +52,7 @@ Persona Lector::leerPersonaAux(int i) {
     }
 
     p.setRespuestas(respuestas);
-
     delete[] respuestas;
-
     p.setId(i);
   }
   return p;
@@ -65,6 +66,7 @@ Lista<Persona> Lector::cargarListaPersonas() {
   while (p.getNombre() != "") {
     l.push_back(p);
     i++;
+    
     p = leerPersonaAux(i);
   }
   return l;

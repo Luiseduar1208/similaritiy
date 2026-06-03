@@ -1,0 +1,204 @@
+\doxysection{Grupo Class Reference}
+\hypertarget{classGrupo}{}\label{classGrupo}\index{Grupo@{Grupo}}
+
+
+Clase que contiene a las personas parecidas entre si, tambien tiene el metodo para calcular la distancia con otras personas.  
+
+
+
+
+{\ttfamily \#include $<$Grupo.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGrupo_a70d129be3d6d90ddbdb367b307c42695}{Grupo}} ()
+\item 
+\mbox{\hyperlink{classGrupo_ac0a18d5e4c7dec04b5bb75bdb020da86}{\texorpdfstring{$\sim$}{\string~}\+Grupo}} ()
+\item 
+\mbox{\hyperlink{classGrupo_af4da3aff9e6f635436546f5e67ca2b38}{Grupo}} (const \mbox{\hyperlink{classGrupo}{Grupo}} \&)
+\item 
+\mbox{\hyperlink{classGrupo}{Grupo}} \& \mbox{\hyperlink{classGrupo_a743ae5e70ffa0680324df31a5e48312f}{operator=}} (const \mbox{\hyperlink{classGrupo}{Grupo}} \&)
+\begin{DoxyCompactList}\small\item\em Sobrecarga del operador de asignacion. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classGrupo_af53b6facc998bc94f6b1300e7d803e27}{add\+Miembro}} (int)
+\begin{DoxyCompactList}\small\item\em agrega un miembro por referencia \end{DoxyCompactList}\item 
+\Hypertarget{classGrupo_ab432513d82389ba365a8c906ba32ad64}\label{classGrupo_ab432513d82389ba365a8c906ba32ad64} 
+void {\bfseries limpiar\+Miembros} ()
+\begin{DoxyCompactList}\small\item\em Borra a los miembros del grupo, liberando memoria. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLista}{Lista}}$<$ int $>$ \& \mbox{\hyperlink{classGrupo_aa62e8aee2b51038420fdfdcfac1ba025}{get\+Miembros}} ()
+\item 
+int \mbox{\hyperlink{classGrupo_ac7a598815d22bb0690b1f83175c0aaad}{get\+Cant\+Miembros}} ()
+\item 
+\Hypertarget{classGrupo_adbac8718fa59d381e87412d5747ede83}\label{classGrupo_adbac8718fa59d381e87412d5747ede83} 
+double \texorpdfstring{$\ast$}{*} {\bfseries get\+Centroide} ()
+\item 
+void \mbox{\hyperlink{classGrupo_ad40e0d363264d074e467b744335d1b3f}{set\+Centroide}} (double \texorpdfstring{$\ast$}{*})
+\item 
+void \mbox{\hyperlink{classGrupo_a6cee54c1f789fbc015aecf11300ddddc}{recalcular\+Centroide}} (\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&)
+\begin{DoxyCompactList}\small\item\em Metodo que recalcula el centroide del grupo cuando este ya esta lleno. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classGrupo_ae4489ffa502dd9f90684d0384e7a049d}{calcular\+Una\+Distancia}} (\mbox{\hyperlink{classPersona}{Persona}} \&, \mbox{\hyperlink{classPersona}{Persona}} \&, int)
+\begin{DoxyCompactList}\small\item\em Calcula la distancia entre dos personas. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classGrupo_a7ba3d6c99f5a2e9e10b1c6bcb10094ab}{calcular\+Distancias}} (\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&, int)
+\begin{DoxyCompactList}\small\item\em Metodo que calcula todas las distancias que pide el usuario. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \& \mbox{\hyperlink{classGrupo_a56bdeeaf84493694010bed3fcc885979}{buscar\+Mas\+Similar}} (int, \mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&, int)
+\begin{DoxyCompactList}\small\item\em Metodo que busca las personas mas similares viendo las distancias. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que contiene a las personas parecidas entre si, tambien tiene el metodo para calcular la distancia con otras personas. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classGrupo_a70d129be3d6d90ddbdb367b307c42695}\label{classGrupo_a70d129be3d6d90ddbdb367b307c42695} 
+\index{Grupo@{Grupo}!Grupo@{Grupo}}
+\index{Grupo@{Grupo}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{Grupo()}{Grupo()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Grupo\+::\+Grupo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Constructor por omision \Hypertarget{classGrupo_ac0a18d5e4c7dec04b5bb75bdb020da86}\label{classGrupo_ac0a18d5e4c7dec04b5bb75bdb020da86} 
+\index{Grupo@{Grupo}!````~Grupo@{\texorpdfstring{$\sim$}{\string~}Grupo}}
+\index{````~Grupo@{\texorpdfstring{$\sim$}{\string~}Grupo}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Grupo()}{\string~Grupo()}}
+{\footnotesize\ttfamily Grupo\+::\texorpdfstring{$\sim$}{\string~}\+Grupo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Destructor del grupo, llama al metodo lib() \Hypertarget{classGrupo_af4da3aff9e6f635436546f5e67ca2b38}\label{classGrupo_af4da3aff9e6f635436546f5e67ca2b38} 
+\index{Grupo@{Grupo}!Grupo@{Grupo}}
+\index{Grupo@{Grupo}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{Grupo()}{Grupo()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Grupo\+::\+Grupo (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classGrupo}{Grupo}} \&}]{other }\end{DoxyParamCaption})}
+
+Constructor por copia 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classGrupo_af53b6facc998bc94f6b1300e7d803e27}\label{classGrupo_af53b6facc998bc94f6b1300e7d803e27} 
+\index{Grupo@{Grupo}!addMiembro@{addMiembro}}
+\index{addMiembro@{addMiembro}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{addMiembro()}{addMiembro()}}
+{\footnotesize\ttfamily void Grupo\+::add\+Miembro (\begin{DoxyParamCaption}\item[{int}]{idx }\end{DoxyParamCaption})}
+
+
+
+agrega un miembro por referencia 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Indice} & de la persona en la lista, es tipo int \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classGrupo_a56bdeeaf84493694010bed3fcc885979}\label{classGrupo_a56bdeeaf84493694010bed3fcc885979} 
+\index{Grupo@{Grupo}!buscarMasSimilar@{buscarMasSimilar}}
+\index{buscarMasSimilar@{buscarMasSimilar}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{buscarMasSimilar()}{buscarMasSimilar()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \& Grupo\+::buscar\+Mas\+Similar (\begin{DoxyParamCaption}\item[{int}]{su\+Id,  }\item[{\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&}]{personas,  }\item[{int}]{cuantos }\end{DoxyParamCaption})}
+
+
+
+Metodo que busca las personas mas similares viendo las distancias. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Metrica} & de tipo int \\
+\hline
+{\em \doxylink{classLista}{Lista}} & de personas por referencia \\
+\hline
+{\em Cantidad} & de busquedas tipo int \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{classLista}{Lista} de personas por referencia 
+\end{DoxyReturn}
+\Hypertarget{classGrupo_a7ba3d6c99f5a2e9e10b1c6bcb10094ab}\label{classGrupo_a7ba3d6c99f5a2e9e10b1c6bcb10094ab} 
+\index{Grupo@{Grupo}!calcularDistancias@{calcularDistancias}}
+\index{calcularDistancias@{calcularDistancias}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{calcularDistancias()}{calcularDistancias()}}
+{\footnotesize\ttfamily void Grupo\+::calcular\+Distancias (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&}]{personas,  }\item[{int}]{metrica }\end{DoxyParamCaption})}
+
+
+
+Metodo que calcula todas las distancias que pide el usuario. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classLista}{Lista}} & de personas por referencia \\
+\hline
+{\em Metrica} & de tipo int \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classGrupo_ae4489ffa502dd9f90684d0384e7a049d}\label{classGrupo_ae4489ffa502dd9f90684d0384e7a049d} 
+\index{Grupo@{Grupo}!calcularUnaDistancia@{calcularUnaDistancia}}
+\index{calcularUnaDistancia@{calcularUnaDistancia}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{calcularUnaDistancia()}{calcularUnaDistancia()}}
+{\footnotesize\ttfamily double Grupo\+::calcular\+Una\+Distancia (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classPersona}{Persona}} \&}]{p1,  }\item[{\mbox{\hyperlink{classPersona}{Persona}} \&}]{p2,  }\item[{int}]{metrica }\end{DoxyParamCaption})}
+
+
+
+Calcula la distancia entre dos personas. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classPersona}{Persona}} & por referencia \\
+\hline
+{\em \doxylink{classPersona}{Persona}} & por referencia \\
+\hline
+{\em Metrica} & de tipo int \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Distancia de tipo double 
+\end{DoxyReturn}
+\Hypertarget{classGrupo_ac7a598815d22bb0690b1f83175c0aaad}\label{classGrupo_ac7a598815d22bb0690b1f83175c0aaad} 
+\index{Grupo@{Grupo}!getCantMiembros@{getCantMiembros}}
+\index{getCantMiembros@{getCantMiembros}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{getCantMiembros()}{getCantMiembros()}}
+{\footnotesize\ttfamily int Grupo\+::get\+Cant\+Miembros (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Getter de la cantidad de miembros \Hypertarget{classGrupo_aa62e8aee2b51038420fdfdcfac1ba025}\label{classGrupo_aa62e8aee2b51038420fdfdcfac1ba025} 
+\index{Grupo@{Grupo}!getMiembros@{getMiembros}}
+\index{getMiembros@{getMiembros}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{getMiembros()}{getMiembros()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLista}{Lista}}$<$ int $>$ \& Grupo\+::get\+Miembros (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Getter de los miembros \Hypertarget{classGrupo_a743ae5e70ffa0680324df31a5e48312f}\label{classGrupo_a743ae5e70ffa0680324df31a5e48312f} 
+\index{Grupo@{Grupo}!operator=@{operator=}}
+\index{operator=@{operator=}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classGrupo}{Grupo}} \& Grupo\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classGrupo}{Grupo}} \&}]{other }\end{DoxyParamCaption})}
+
+
+
+Sobrecarga del operador de asignacion. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classGrupo}{Grupo}} & por referencia \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Referencia a si mismo 
+\end{DoxyReturn}
+\Hypertarget{classGrupo_a6cee54c1f789fbc015aecf11300ddddc}\label{classGrupo_a6cee54c1f789fbc015aecf11300ddddc} 
+\index{Grupo@{Grupo}!recalcularCentroide@{recalcularCentroide}}
+\index{recalcularCentroide@{recalcularCentroide}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{recalcularCentroide()}{recalcularCentroide()}}
+{\footnotesize\ttfamily void Grupo\+::recalcular\+Centroide (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classLista}{Lista}}$<$ \mbox{\hyperlink{classPersona}{Persona}} $>$ \&}]{personas }\end{DoxyParamCaption})}
+
+
+
+Metodo que recalcula el centroide del grupo cuando este ya esta lleno. 
+
+\texorpdfstring{$<$}{<} Setter del centroide 
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{classLista}{Lista}} & de personas por referencia \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classGrupo_ad40e0d363264d074e467b744335d1b3f}\label{classGrupo_ad40e0d363264d074e467b744335d1b3f} 
+\index{Grupo@{Grupo}!setCentroide@{setCentroide}}
+\index{setCentroide@{setCentroide}!Grupo@{Grupo}}
+\doxysubsubsection{\texorpdfstring{setCentroide()}{setCentroide()}}
+{\footnotesize\ttfamily void Grupo\+::set\+Centroide (\begin{DoxyParamCaption}\item[{double \texorpdfstring{$\ast$}{*}}]{c }\end{DoxyParamCaption})}
+
+\texorpdfstring{$<$}{<} Getter del centroide 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Grupo_8h}{Grupo.\+h}}\item 
+Grupo.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,164 @@
+\doxysection{Lista.\+h}
+\hypertarget{Lista_8h_source}{}\label{Lista_8h_source}\mbox{\hyperlink{Lista_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_PLANTILLA\_LISTA}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_PLANTILLA\_LISTA}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include<iostream>}}
+\DoxyCodeLine{00004\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{template}<\ \textcolor{keyword}{class}\ T\ >}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classLista}{Lista}}\ \{}
+\DoxyCodeLine{00022\ \ \ \ \textcolor{keyword}{friend}\ ostream\&\ \mbox{\hyperlink{classLista_a4deb023fefb7e66a1cdf377515dec5d6}{operator<<}}(\ ostream\&\ salida\ ,\mbox{\hyperlink{classLista}{Lista}}\ \&\ lista\ )\{}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ lista.imprimir(\ salida\ );}
+\DoxyCodeLine{00024\ \ \ \ \}}
+\DoxyCodeLine{00025\ \ \ \ \textcolor{keyword}{private}:\ }
+\DoxyCodeLine{00026\ \ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{class\ }Celda\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ }
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ T\ elemento;\ }
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ Celda\ *\ anterior;\ }
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ Celda\ *\ siguiente;\ }
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ Celda(\ T\ elemento\ )\{\ }
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ this-\/>elemento\ =\ elemento;}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ this-\/>siguiente\ =\ 0;}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ this-\/>anterior\ =\ 0;}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \}\ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \ \ \ \ Celda\ *\ primera;\ }
+\DoxyCodeLine{00045\ \ \ \ \ Celda\ *\ ultima;\ }
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{int}\ size;\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordtype}{void}\ \_init()\{\ }
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ this-\/>primera\ =\ 0;}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ this-\/>ultima\ =\ 0;\ \ \ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ this-\/>size\ =\ 0;}
+\DoxyCodeLine{00055\ \ \ \ \ \}}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ }
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{void}\ \_liberarMemoria()\{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ Celda\ *\ actual\ =\ primera;}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ Celda\ *\ victima;}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}(actual)\{}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ victima\ =\ actual;}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ actual\ =\ actual-\/>siguiente;}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ victima;}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \}\ \ \ }
+\DoxyCodeLine{00068\ \ \ \ \ \}\ \ \ \ \ }
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \ \ \ \ \mbox{\hyperlink{classLista_a1f668b36909182ef1360b48503529a31}{Lista}}()\{\ }
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \_init();}
+\DoxyCodeLine{00074\ \ \ \ \ \}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \ \ \ \ \mbox{\hyperlink{classLista_a4d7394b2728a00ad8404965b2e15d096}{\string~Lista}}()\{\ }
+\DoxyCodeLine{00077\ \ \ \ \ \_liberarMemoria();}
+\DoxyCodeLine{00078\ \ \ \ \ \}}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00084\ \ \ \ \ \mbox{\hyperlink{classLista_ab1e432edeceec5cfdfe7777e1eedd165}{Lista}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classLista}{Lista}}\ \&\ otra)\{\ \ \ \ }
+\DoxyCodeLine{00085\ \ \ \ \ \_init();}
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordflow}{if}(otra.primera)\{}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ this-\/>primera\ =\ \textcolor{keyword}{new}\ Celda\ (\ otra.primera-\/>elemento\ );}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ this-\/>ultima\ =\ this-\/>primera;}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ Celda\ *\ actualThis\ =\ this-\/>primera;}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ Celda\ *\ actualOtra\ =\ otra.primera;}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}(actualOtra-\/>siguiente)\{}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ \ \ \ \ actualThis-\/>siguiente\ =\ \textcolor{keyword}{new}\ Celda(\ actualOtra-\/>siguiente-\/>elemento);}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ actualThis-\/>siguiente-\/>anterior\ =\ actualThis;}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \ \ \ \ ultima\ =\ actualThis-\/>siguiente;}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ actualThis\ =\ actualThis-\/>siguiente;}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ actualOtra\ =\ actualOtra-\/>siguiente;}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \ \ \ \ this-\/>size\ =\ otra.size;}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00100\ \ \ \ \ \}}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00107\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista}}\&\ \mbox{\hyperlink{classLista_a8e15d78e45d53ef28d3da4f17b245ebc}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classLista}{Lista}}\ \&\ otra)\{}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \textcolor{keywordflow}{if}(this-\/>primera)\{}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \_liberarMemoria();}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \_init();}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \mbox{\hyperlink{classLista}{Lista}}\ victima(\ otra\ );}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ this-\/>primera\ =\ victima.primera;}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ this-\/>ultima\ =\ victima.ultima;}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ victima.primera\ =\ 0;}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ victima.ultima\ =\ 0;}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ this-\/>size\ =\ otra.size;}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00119\ \ \ \ \ \}}
+\DoxyCodeLine{00120\ \ \ \ \ \ }
+\DoxyCodeLine{00126\ \ \ \ \ \mbox{\hyperlink{classLista}{Lista}}\&\ \mbox{\hyperlink{classLista_a56ed69b93404ab3fad9852a127ea0a45}{push\_back}}(T\ elemento)\{}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ Celda\ *\ nueva\ =\ \textcolor{keyword}{new}\ Celda\ (\ elemento\ );}
+\DoxyCodeLine{00128\ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!primera)\{}
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ \ \ primera\ =\ nueva;}
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ \ \ ultima\ =\ nueva;}
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00132\ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \ \ ultima-\/>siguiente\ =\ nueva;}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ \ \ \ \ nueva-\/>anterior\ =\ ultima;}
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \ \ \ \ ultima\ =\ nueva;}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ size++;}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00139\ \ \ \ \ \}}
+\DoxyCodeLine{00140\ }
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLista_a5bece8ad206f5e6497f8cc23419ed051}{pop}}()\ \{}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (primera)\ \{}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \ \ \ \ Celda*\ victim\ =\ primera;}
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ \ \ \ \ primera\ =\ primera-\/>siguiente;}
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (primera)\ \{}
+\DoxyCodeLine{00151\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ primera-\/>anterior\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00152\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ultima\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ }
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \ \ \ \ victim-\/>siguiente\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ victim;}
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ \ \ \ \ size-\/-\/;}
+\DoxyCodeLine{00159\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00160\ \ \ \ \ \}}
+\DoxyCodeLine{00161\ }
+\DoxyCodeLine{00166\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classLista_a0de782b948cb57cfd175df5be06c93d8}{isEmpty}}()\ \{}
+\DoxyCodeLine{00167\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ (size\ ==\ 0);}
+\DoxyCodeLine{00168\ \ \ \ \ \}}
+\DoxyCodeLine{00169\ }
+\DoxyCodeLine{00174\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classLista_a8aa86fb2487cf9cb9167da8853ca3302}{getSize}}()\ \{}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ size;}
+\DoxyCodeLine{00176\ \ \ \ \ \}}
+\DoxyCodeLine{00177\ }
+\DoxyCodeLine{00183\ \ \ \ \ T\&\ \mbox{\hyperlink{classLista_a8ede50ec33a076d65630b0d264bb00cc}{getAt}}(\textcolor{keywordtype}{int}\ idx)\ \{}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ Celda*\ actual\ =\ primera;}
+\DoxyCodeLine{00185\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ i\ =\ 0;\ }
+\DoxyCodeLine{00186\ }
+\DoxyCodeLine{00187\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (actual\ !=\ \textcolor{keyword}{nullptr}\ \&\&\ i\ <\ idx)\ \{}
+\DoxyCodeLine{00188\ \ \ \ \ \ \ \ \ \ \ \ \ actual\ =\ actual-\/>siguiente;}
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{00190\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00191\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ actual-\/>elemento;}
+\DoxyCodeLine{00192\ \ \ \ \ \}}
+\DoxyCodeLine{00193\ }
+\DoxyCodeLine{00197\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLista_a93eac640bf43e07294a86b801050106c}{ordenar}}()\ \{}
+\DoxyCodeLine{00198\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (primera\ ==\ \textcolor{keyword}{nullptr})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00199\ }
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ size\ -\/\ 1;\ i++)\ \{}
+\DoxyCodeLine{00201\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ j\ =\ 0;\ j\ <\ size\ -\/\ i\ -\/\ 1;\ j++)\ \{}
+\DoxyCodeLine{00202\ \ \ \ \ \ \ \ \ \ \ \ \ Celda*\ a\ =\ \mbox{\hyperlink{classLista_a8ede50ec33a076d65630b0d264bb00cc}{getAt}}(j);}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \ \ \ \ Celda*\ b\ =\ \mbox{\hyperlink{classLista_a8ede50ec33a076d65630b0d264bb00cc}{getAt}}(j\ +\ 1);}
+\DoxyCodeLine{00204\ }
+\DoxyCodeLine{00205\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (a\ !=\ \textcolor{keyword}{nullptr}\ \&\&\ b\ !=\ \textcolor{keyword}{nullptr}\ \&\&}
+\DoxyCodeLine{00206\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ a-\/>data\ <\ b-\/>data)\ \{\ }
+\DoxyCodeLine{00207\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ T*\ tmp\ =\ a-\/>data;}
+\DoxyCodeLine{00208\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ a-\/>data\ =\ b-\/>data;}
+\DoxyCodeLine{00209\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ b-\/>data\ =\ tmp;}
+\DoxyCodeLine{00210\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00211\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00212\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00213\ \ \ \ \ \}}
+\DoxyCodeLine{00214\ }
+\DoxyCodeLine{00215\ }
+\DoxyCodeLine{00216\ \};}
+\DoxyCodeLine{00217\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

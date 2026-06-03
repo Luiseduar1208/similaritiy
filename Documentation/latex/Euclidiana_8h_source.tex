@@ -1,0 +1,35 @@
+\doxysection{Euclidiana.\+h}
+\hypertarget{Euclidiana_8h_source}{}\label{Euclidiana_8h_source}\mbox{\hyperlink{Euclidiana_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_EUCLIDIANA}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_EUCLIDIANA}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Persona_8h}{Persona.h}}"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <cmath>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classEuclidiana}{Euclidiana}}\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00013\ \ \ \ \ T\ distancia;\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classEuclidiana_a5c8fb903c052236b0867c09e3c0ec7cd}{Euclidiana}}()\{\ }
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ distancia\ =\ 0;}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{classEuclidiana_a99ba0449e3c389d6544484780badb69b}{Euclidiana}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\{\ }
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ distancia\ =\ \mbox{\hyperlink{classEuclidiana_ad146b21e702322bb14487477372a4339}{calcularDistancia}}(persona1,persona2);}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00035\ \ \ \ \ T\ \mbox{\hyperlink{classEuclidiana_ad146b21e702322bb14487477372a4339}{calcularDistancia}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\{\ }
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ T\ dato\ =\ 0;\ }
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{Persona_8h_aac6bcd43e055d2a6b1a80c5a90b0b354}{CANT}};\ i++)\ \{}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ T\ datoAux\ =\ pow(persona1.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i)\ -\/\ persona2.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i)\ ,\ 2);}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ dato\ +=\ datoAux;}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ T\ total\ =\ sqrt(dato);}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ total;}
+\DoxyCodeLine{00043\ \ \ \ \ \}}
+\DoxyCodeLine{00044\ \ \ \ \ }
+\DoxyCodeLine{00045\ \};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

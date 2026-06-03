@@ -1,0 +1,33 @@
+\doxysection{Hamming.\+h}
+\hypertarget{Hamming_8h_source}{}\label{Hamming_8h_source}\mbox{\hyperlink{Hamming_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ \_HAMMING}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ \_HAMMING}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Persona_8h}{Persona.h}}"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <cmath>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classHamming}{Hamming}}\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00013\ \ \ \ \ T\ distancia;\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classHamming_a16d9e817b9b5103e2fc3cc2a36dab6fe}{Hamming}}()\{\ }
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ distancia\ =\ 0;}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{classHamming_aaf3bdefb0fcec306ed27da18b6ecbb92}{Hamming}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\{\ }
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ distancia\ =\ \mbox{\hyperlink{classHamming_a824cece6650ffa2f41648862469c09c7}{calcularDistancia}}(persona1,persona2);}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00035\ \ \ \ \ T\ \mbox{\hyperlink{classHamming_a824cece6650ffa2f41648862469c09c7}{calcularDistancia}}(\mbox{\hyperlink{classPersona}{Persona}}\&\ persona1,\ \mbox{\hyperlink{classPersona}{Persona}}\&\ persona2)\{\ }
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ T\ dato\ =\ 0;\ }
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{Persona_8h_aac6bcd43e055d2a6b1a80c5a90b0b354}{CANT}};\ i++)\ \{}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ dato\ +=\ (persona1.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i)\ ==\ persona2.\mbox{\hyperlink{classPersona_a628b88fba520bbdb3d9693b9af06089a}{getAt}}(i));}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ dato;}
+\DoxyCodeLine{00041\ \ \ \ \ \}}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
