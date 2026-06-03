@@ -2,11 +2,23 @@
 #define MATRIZ
 
 template <class T> 
+
+/**
+ * @file Matriz.h
+ * @class Matriz
+ * @brief Plantilla de matriz que tiene elementos de tipo T
+ */
 class Matriz {
   private:
-    T** m;
-    int filas; 
-    int columnas;
+    T** m; /**< matriz */
+    int filas; /**< filas */
+    int columnas; /**< columnas */
+
+    /**
+     * @brief Inicializa la matriz con filas y columnas como parametro
+     * @param Filas tipo int
+     * @param Columnas tipo int
+     */
     void _init(int row, int col) {
 
       filas = row;
@@ -18,6 +30,10 @@ class Matriz {
         m[i] = new T[col];
       }
     }
+
+    /**
+     * @brief Metodo que llama el destructor
+     */
     void _liberate() {
       for (int i = 0; i < filas; i++){
         delete[] m[i];
@@ -27,6 +43,10 @@ class Matriz {
 
     }
 
+    /**
+     * @brief Clona una matriz a partir de otra
+     * @param Matriz por referencia
+     */
     void clone(const Matriz& other) {
       this->_init(other.filas, other.columnas);
 
@@ -39,29 +59,36 @@ class Matriz {
         }
       }
     } 
+
   public:
-    Matriz() {
+    Matriz() { /**< Constructor por omision */
       this->filas = 0;
       this->columnas = 0;
       this->m = 0;
     }
 
-    Matriz(int square) {
+
+    Matriz(int square) { /**<Constructor de matriz cuadrada */
       _init(square, square);
     }
 
-    Matriz(int row, int col) {
+    Matriz(int row, int col) { /**< Constructor de matriz con filas y columnas diferentes */
       _init(row, col);
     }
 
-    Matriz(Matriz& other) {
+    Matriz(Matriz& other) { /**< Constructor por copia */
       clone(other);
     }
 
-    ~Matriz() {
+    ~Matriz() { /**< Destructor de la matriz */
       _liberate();
     }
 
+    /**
+     * @brief Sobrecarga del operador de asignacion
+     * @param Matriz por referencia
+     * @return Referencia a si mismo
+     */
     Matriz& operator=(const Matriz& other) {
       if(m) {
         this->_liberate();
@@ -72,20 +99,27 @@ class Matriz {
       return *this;
     }
 
-    Matriz& set(int r, int c, T dato) {
+    /**
+     * @brief Metodo que hace set del dato un una casilla
+     * @param R tipo int
+     * @param C tipo int
+     * @param Dato tipo T
+     * @return Referencia a si mismo
+     */
+    Matriz& set(int r, int c, T dato) { 
       m[r][c] = dato;
       return *this;
     }
 
-    T get(int r, int c) {
+    T get(int r, int c) { /**< Get del dato en una casilla */
       return m[r][c];
     }
 
-    int getFilas() {
+    int getFilas() { /**< Get de las filas de la matriz */
       return filas;
     }
 
-    int getColumnas() {
+    int getColumnas() { /**< Get de las columnas de la matriz */
       return columnas;
     }
     

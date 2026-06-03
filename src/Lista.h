@@ -5,35 +5,59 @@ using namespace std;
 
 template< class T >
 
+/**
+ * @file Lista.h
+ * @class Lista
+ * @brief Plantilla de lista doblemente enlazada que saca al mayor
+ */
 class Lista {
+	/**
+	 * @brief Sobrecarga del operador de insercion para imprimir la lista
+	 * @param Referencia al flujo de salida
+	 * @param Referencia a la lita por imprimir
+	 * @return Referencia al flujo de salida para imprimir la lista
+	 * @note Al ser una funcion friend, no pertenece a la clase pero tiene acceso a sus atributos
+	 * @relates Lista
+	 */
    friend ostream& operator<<( ostream& salida ,Lista & lista ){
 	   return lista.imprimir( salida );
    }
-   private:   
+   private: 
+   
+	/**
+	 * @class Celda
+	 * @brief Cada celda contiene un elemento tipo T
+	 */    
     class Celda {
 	
       public:
-        T elemento;
-        Celda * anterior;
-        Celda * siguiente;
-        Celda( T elemento ){
+        T elemento; /**< elemento */
+        Celda * anterior; /**< anterior */
+        Celda * siguiente; /**< siguiente */
+        Celda( T elemento ){ /**< Constructor que recibe un dato y lo asigna a la celda */
           this->elemento = elemento;
           this->siguiente = 0;
           this->anterior = 0;
         }	 
     };
 
-    Celda * primera;
-	  Celda * ultima;
-		int size;
+    Celda * primera; /** < primera */
+	Celda * ultima; /** <ultima */
+	int size; /**< size */
 
-    void _init(){
+	/**
+	 * @brief Inicializa la celda con todo nulo
+	 */
+    void _init(){ 
 	    this->primera = 0;
 	    this->ultima = 0;	
-			this->size = 0;
+		this->size = 0;
     }
 	  
-	  void _liberarMemoria(){
+	/**
+	 * @brief Libera la memoria borrando todas las celdas
+	 */
+	void _liberarMemoria(){
 	    Celda * actual = primera;
 	    Celda * victima;
 	    while(actual){
@@ -45,12 +69,18 @@ class Lista {
 
    public:
 
-  Lista(){
+  	Lista(){ /**< Constructor por omision */
 	  _init();
-  }
-	~Lista(){
+  	}
+
+  	~Lista(){ /**< Destructor de Lista */
     _liberarMemoria();
-  }
+  	}
+
+	/**
+	 * @brief Constructor por copia 
+	 * @param Lista por referencia
+	 */
 	Lista(const Lista & otra){	
     _init();
     if(otra.primera){
@@ -66,8 +96,14 @@ class Lista {
 		    actualOtra = actualOtra->siguiente;
 	    }
 			this->size = otra.size;
+      }
     }
-  }
+
+	/**
+	 * @brief Sobrecarga del operador de asignacion
+	 * @param Lista por referencia
+	 * @return Referencia a si mismo
+	 */
 	Lista& operator=(const Lista & otra){
 	  if(this->primera){
    	  _liberarMemoria();
@@ -78,11 +114,16 @@ class Lista {
 	  this->ultima = victima.ultima;
 	  victima.primera = 0;
 	  victima.ultima = 0;
-		this->size = otra.size;
+	  this->size = otra.size;
 	  return *this;
-  }
+    }
 	 
-  Lista& push_back(T elemento){
+	/**
+	 * @brief Agrega un nuevo elemento a la lista que entra como primero
+	 * @param Elemento de tipo T
+	 * @return Referencia a si mismo
+	 */
+    Lista& push_back(T elemento){
 	  Celda * nueva = new Celda ( elemento );
 	  if(!primera){
 		  primera = nueva;
@@ -95,8 +136,12 @@ class Lista {
 	  }
 		size++;
 		return *this;
-  }
+    }
 
+	/**
+	 * @brief Saca al primero de la lista, el segundo se vuelve el primero
+	 * Si no hay segunda la lista queda nula
+	 */
 	void pop() {
 		if (primera) {
 			Celda* victim = primera;
@@ -114,14 +159,27 @@ class Lista {
 		}
 	}
 
+	/**
+	 * @brief Devuelve 0 si la lista no esta vacia, caso contratio x != 0
+	 * @return Numero tipo int
+	 */
 	int isEmpty() {
 		return (size == 0);
 	}
 
+	/**
+	 * @brief Devuelve la cantidad de elementos en la lista
+	 * @return Numero tipo int
+	 */
 	int getSize() {
 		return size;
 	}
 
+	/**
+	 * @brief Devuelve el elemento de una celda en especifico mediante su id
+	 * @param Indice tipo int
+	 * @return Dato tipo T
+	 */
 	T& getAt(int idx) {
 		Celda* actual = primera;
 		int i = 0; 
@@ -133,6 +191,9 @@ class Lista {
 		return actual->elemento;
 	}
 
+	/**
+	 * @brief Metodo que ordena la lista de mayor a menor
+	 */
 	void ordenar() {
 		if (primera == nullptr) return;
 
