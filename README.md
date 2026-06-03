@@ -24,7 +24,7 @@ En orden para ejecutar el programa, se deben seguir los siguientes pasos:
 
  `g++ -o nombreAEleccionParaElEjecutable *.cpp`
 
-**3** El programa le va a pedir ingresar un número menor a la mitad - 1 de la cantidad de personas sometidas a la prueba. **Nota:** Si ingresa un número mayor a ese el programa se lo va a pedir de nuevo. **Sin embargo, para la eleccion de grupos del algoritmo *kmeans* la óptima cantidad de grupos es dada por sqrt(n/2) donde n es la cantidad de personas sometidas al test. Por tanto**
+**3** El programa le va a pedir ingresar un número menor a la mitad - 1 de la cantidad de personas sometidas a la prueba. **Nota:** Si ingresa un número mayor a ese el programa se lo va a pedir de nuevo. **Sin embargo, para la eleccion de grupos del algoritmo *kmeans* la cantidad ÓPTIMA de grupos es dada por sqrt(n/2) donde n es la cantidad de personas sometidas al test.**
 
 **4** El programa le pedirá el nombre de la persona que quiere buscar. **Advertencia:** El nombre hay que escribirlo igual que como sale en el csv.
 
