@@ -16,9 +16,8 @@ int main() {
   Lista<Persona> lista = l.cargarListaPersonas();
 
   while(!l.isOpen()) {
-    cout << "Error: El archivo no se pudo abrir, digite el nombre de nuevo: ";
-    cin >> archivo;
-    l.cambiarArchivo(archivo);
+    cout << "Error: El archivo no se pudo abrir y el programa se detuvo" << endl;
+    return 0;
   }
   while(lista.getSize() <= 0) {
     cout << "El archivo está vacío y el programa se detuvo." << endl;
