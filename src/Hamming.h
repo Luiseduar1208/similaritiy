@@ -35,7 +35,7 @@ template <class T> class Hamming {
     T calcularDistancia(Persona& persona1, Persona& persona2){ 
         T dato = 0; 
         for (int i = 0; i < CANT; i++) {
-            dato += (persona1.getAt(i) == persona2.getAt(i));
+            dato += (persona1.getAt(i) != persona2.getAt(i));
         }
         return dato;
     }
